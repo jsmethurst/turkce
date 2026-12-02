@@ -1,6 +1,6 @@
 TÜRKÇE — SÖZLÜK
 
-466 verbs · 1291 non-verbs · 40 topics
+466 verbs · 1290 non-verbs · 40 topics
 
 ============================================================
 FİİLLER (VERBS)
@@ -2446,8 +2446,7 @@ ince                      thin
 kalın                     thick
 ayakkabılık               shoe rack
 disiplinli                disciplined
-motive edici              motivated
-girişimci                 entreprenurial
+girişimci                 entrepreneurial
 birimiz                   one of us
 ikimiz                    both of us / the two of us
 üçümüz                    the three of us
@@ -2457,10 +2456,10 @@ an                        moment / instant
 özgürlük                  freedom
 torunlar                  grandchildren
 kurabiye                  cookie
-
-A2 DERSTE 126-128
------------------
 unutkan                   forgetful
+
+A2 DERSTE 126-127
+-----------------
 unutkanlık                forgetfulness
 dahil değil               not including
 
@@ -2511,7 +2510,7 @@ bilgisayar, telefon, cep telefonu, televizyon, radyo, internet, kanal, dizi, hab
 
 Personality & Appearance
 ------------------------
-çalışkan, tembel, komik, yakışıklı, yardımsever, neşeli, sakin, kısa saçlı, şişman, güzel, genç, uzun, kısa, zayıf, çirkin, ünlü, dünyaca ünlü, ülkece ünlü, dominant, çok bilmiş, disiplinli, motive edici, girişimci, unutkan, unutkanlık
+çalışkan, tembel, komik, yakışıklı, yardımsever, neşeli, sakin, kısa saçlı, şişman, güzel, genç, uzun, kısa, zayıf, çirkin, ünlü, dünyaca ünlü, ülkece ünlü, dominant, çok bilmiş, disiplinli, girişimci, unutkan, unutkanlık
 
 School & Study
 --------------
