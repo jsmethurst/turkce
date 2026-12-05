@@ -6202,7 +6202,6 @@ function nextTekrarCard(){
     early = true;
   }
   tekrar.currentEarly = early;
-  if(!early) tekrar.ahead = 0;   // a batch ends when it is used up, or when something becomes due
   const stats = document.getElementById("tekrarStats");
   if(!pickWord){
     tekrar.currentEarly = false;
@@ -6240,7 +6239,7 @@ function nextTekrarCard(){
 function updateTekrarStats(words){
   const now = Date.now();
   const dueCount = words.filter(w=>w.dueAt<=now).length;
-  document.getElementById("tekrarStats").textContent = `${dueCount} due now · ${words.length} term${words.length===1?"":"s"} in rotation` + (tekrar.currentEarly ? ` · practicing ahead, ${tekrar.ahead} left` : "");
+  document.getElementById("tekrarStats").textContent = `${dueCount} due now · ${words.length} term${words.length===1?"":"s"} in rotation` + (tekrar.ahead>0 ? ` · practicing ahead, ${tekrar.ahead} left` : "");
 }
 // The terms in rotation come from the account's lists and answer history, which arrive a moment after the page opens
 // (and the Personal lists after that): when they land while Tekrar is open, redraw the counts, and if the pane was only
@@ -6268,7 +6267,7 @@ function checkTekrar(){
   if(tekrar.mode==="tr2en") autoPlayEn(tekrar.current.en);
   tekrar.flipped = true;
   tekrar.last = key;
-  if(tekrar.currentEarly && tekrar.ahead>0) tekrar.ahead--;
+  if(tekrar.ahead>0) tekrar.ahead--;   // every answered card counts toward the batch of 50, a missed term coming back included
   tekrar.again.forEach(a=>a.wait--);
   if(!correct) tekrar.again.push({key, wait:TEKRAR_AGAIN_MIN + Math.floor(Math.random()*(TEKRAR_AGAIN_MAX-TEKRAR_AGAIN_MIN+1))});
   const answerText = tekrar.mode==="tr2en" ? detail.gloss : detail.inf;
