@@ -1644,7 +1644,7 @@ function setDictionary(verbRows, nonverbRows, topicRows){
   if(topicRows.length) TOPICS.splice(0, TOPICS.length, ...topicRows.map(r=>({key:r.key, label:r.label, terms:r.terms||[]})));
   rebuildTopicSets();
   Object.keys(CASE_INFO).forEach(k=>delete CASE_INFO[k]);
-  verbRows.forEach(r=>{ if(Array.isArray(r.cases) && r.cases.length) CASE_INFO[r.inf] = r.cases; });
+  verbRows.forEach(r=>{ if(Array.isArray(r.cases) && r.cases.length) CASE_INFO[r.k || `verb:${r.inf}`] = r.cases; });
 }
 // The Sözlük built into the page (same rows as the private site's database, which replaces it when available).
 const DICTIONARY = {
@@ -2121,7 +2121,8 @@ verbs: [
 {"inf":"solmak","base":"wither","ing":"withering","past":"withered","pp":"withered","gloss":"to wither","num":null,"page":"a2","order":306.3,"cases":[{"c":"örnek","en":"The flowers are withering.","ex":"Çiçekler soluyor."}]},
 {"inf":"sallanmak","base":"swing","ing":"swinging","past":"swung","pp":"swung","gloss":"to swing (to be swung)","num":null,"page":"a2","order":306.4,"cases":[{"c":"lokatif","en":"The child is swinging on the swing.","ex":"Çocuk salıncak<b>ta</b> sallanıyor."}]},
 {"inf":"sallamak","base":"swing","ing":"swinging","past":"swung","pp":"swung","gloss":"to swing something","num":null,"page":"a2","order":306.5,"cases":[{"c":"akuzatif","en":"I'm swinging my arm.","ex":"Kolum<b>u</b> sallıyorum."}]},
-{"inf":"yerleştirmek","base":"place","ing":"placing","past":"placed","pp":"placed","gloss":"to place","num":null,"page":"a2","order":306.6,"cases":[{"c":"akuzatif","en":"I'm placing the books on the shelf.","ex":"Kitaplar<b>ı</b> rafa yerleştiriyorum."}]}
+{"inf":"yerleştirmek","base":"place","ing":"placing","past":"placed","pp":"placed","gloss":"to place","num":null,"page":"a2","order":306.6,"cases":[{"c":"akuzatif","en":"I'm placing the books on the shelf.","ex":"Kitaplar<b>ı</b> rafa yerleştiriyorum."}]},
+{"inf":"çarpmak","base":"hit accidentally","ing":"hitting accidentally","past":"hit accidentally","pp":"hit accidentally","gloss":"to hit (accidentally)","num":null,"page":"a2","order":306.7,"k":"verb:çarpmak (hit)","cases":[{"c":"datif","en":"I'm bumping into the door.","ex":"Kapı<b>ya</b> çarpıyorum."}]}
 ],
 nonverbs: [
 {"tr":"nesne","en":"object","unit":1,"order":1},
@@ -3457,7 +3458,7 @@ topics: [
 {"key":"health","label":"Health & Body","terms":["hasta","hastalık","ateş","doktor","hastane","dişçi","dişçiye gitmek","geçmiş olsun","beyin","kan","beden","sağlıklı olmak","spor yapmak","yorulmak","doğmak","büyümek","ölmek","ilaç","yaralı","sağlıklı","sağlıksız","yaşlanmak","alın","karın","burun","ağız","hapşırmak","göğüs kafesi","baş","kafa","saç","çene","yanak","kulak","göz","kirpik","kaş","boyun","boğaz","omuz","kol","dirsek","bilek","ayak bileği","el","parmak","avuç","bacak","diz","ayak","topuk","sırt","bel","ayak parmağı","tırnak","dudak","dil","diş","kas","sakal","bıyık","göğüs","kucak","ağrı","başı ağrı","karnı ağrı","dişi ağrı","dizi ağrı","grip","hap","şurup","eczane","eczaneci","nezle","teşhiş","halsiz","şikayet","reçete","tedavi","ağrımak","acımak","hıçkırmak","nezle olmak","öksürmek","uykulu","termometre","işitme engelli","kilolu","diyet yapmak","cilt bakımı"],"order":25},
 {"key":"communication","label":"Talking & Communicating","terms":["konuşmak","söylemek","demek","sormak","soru sormak","cevaplamak","anlatmak","açıklamak","bahsetmek","dinlemek","duymak","anlamak","tekrar etmek","telefon etmek","mesaj atmak","göndermek","mektup","e-posta adresi","davet etmek","teklif etmek","yardım etmek","paylaşmak","tanışmak","görüşmek","buluşmak","buluşma","cümle","şaka","izin","emretmek","yollamak","seçim","izin vermek","karşı çıkmak","yasaklamak","bilgi","telgraf","telsiz telefon","işaret","yüksek ses","haberleşmek","sohbet etmek","mesajlaşmak","mektuplaşmak","selamlaşmak","boşver","birine yardım etmek","birine teşekkür etmek","birine izin vermek","bir soruya cevap vermek","birine davet göndermek","birine rastlamak","birine eşlik etmek","bir konuda ısrar etmek","bir durumdan şikâyet etmek","bir konudan bahsetmek","bir konuyu anlatmak","bir teklifi kabul etmek","bir daveti reddetmek","bir çözüm önermek","bir durumu açıklamak","bir konuda uzlaşmak","bir düşünceyi dile getirmek","dilemek","tanıtmak","seslenmek"],"order":26},
 {"key":"movement","label":"Coming & Going","terms":["gitmek","gelmek","dönmek","geri dönmek","çıkmak","dışarı çıkmak","girmek","geçmek","yürümek","koşmak","binmek","inmek","durmak","oturmak","kalkmak","uğramak","tırmanmak","düşmek","taşınmak","ayrılmak","katılmak","gecikmek","yetişmek","uğurlamak","uzanmak","kaçmak","dağılmak","görünmek","kaybolmak","hızlanmak","yavaşlamak","gezdirmek","dolaşmak","pasaja gitmek","varmak","bir yere yaklaşmak","bir yere ulaşmak","bir tehlikeden kurtulmak","birinden uzaklaşmak","bir işten ayrılmak","bir yerden kaçmak","bir şeyden sakınmak","yanaşmak","sallanmak","sallamak"],"order":27},
-{"key":"actions","label":"Everyday Actions","terms":["açmak","kapatmak","açılmak","kapanmak","koymak","getirmek","götürmek","taşımak","tutmak","kaldırmak","kesmek","eklemek","kırmak","kırılmak","çekmek","bırakmak","bulmak","aramak","kullanmak","göstermek","vermek","almak","kilitlemek","dokunmak","toplamak","değiştirmek","değişmek","çalıştırmak","çalmak","katlamak","birikmek","savaşmak","dövüşmek","eşleştirmek","dirsek atmak","ayırmak","yakalamak","uçmak","vurmak","düşürmek","boşaltmak","saklamak","bastırmak","imzalamak","onaylamak","reddetmek","tavsiye etmek","saldırmak","savunmak","korumak","engellemek","tamir etmek","montaj","montaj yapmak","edinmek","edilmek","zorunda kalmak","mecbur kalmak","çatlamak","yanmak","koparmak","kokmak","karışmak","basmak","öpmek","gerekmek","silmek","okşamak","zarar vermek","destek olmak","süt sağmak","havlamak","dilek tutmak","patlamak","hayatını kaybetmek","mezun olmak","elektrik kesilmek","burs almak","ağaç dikmek","yaygınlaşmak","üretmek","sigara içmek","yakalanmak","karşılaşmak","sulamak","uzatmak","birine alışmak","bir şeye alışmak","bir işe başlamak","birine benzemek","bir şeye ihtiyaç duymak","bir zorluğa dayanmak","bir işe başvurmak","bir konuda başarılı olmak","bir konuda başarısız olmak","bir projede rol almak","bir konuda söz sahibi olmak","bir etkinlikte yer almak","bir şeyden vazgeçmek","bir şeyden yararlanmak","bir kaynaktan faydalanmak","birinden sorumlu olmak","bir olaydan kaynaklanmak","birçok parçadan oluşmak","birini korumak","bir planı değiştirmek","bir problemi çözmek","bir hedefi başarmak","bir görevi tamamlamak","bir geleneği sürdürmek","bir ekibi yönetmek","birini etkilemek","birini desteklemek","bir toplantıyı ertelemek","bir projeyi gerçekleştirmek","bir ayrıntıyı göz ardı etmek","bir engelle mücadele etmek","tüketmek","ertelemek","çözülmek","sığmak","kolaylaşmak","yerleştirmek"],"order":28},
+{"key":"actions","label":"Everyday Actions","terms":["açmak","kapatmak","açılmak","kapanmak","koymak","getirmek","götürmek","taşımak","tutmak","kaldırmak","kesmek","eklemek","kırmak","kırılmak","çekmek","bırakmak","bulmak","aramak","kullanmak","göstermek","vermek","almak","kilitlemek","dokunmak","toplamak","değiştirmek","değişmek","çalıştırmak","çalmak","katlamak","birikmek","savaşmak","dövüşmek","eşleştirmek","dirsek atmak","ayırmak","yakalamak","uçmak","vurmak","düşürmek","boşaltmak","saklamak","bastırmak","imzalamak","onaylamak","reddetmek","tavsiye etmek","saldırmak","savunmak","korumak","engellemek","tamir etmek","montaj","montaj yapmak","edinmek","edilmek","zorunda kalmak","mecbur kalmak","çatlamak","yanmak","koparmak","kokmak","karışmak","basmak","öpmek","gerekmek","silmek","okşamak","zarar vermek","destek olmak","süt sağmak","havlamak","dilek tutmak","patlamak","hayatını kaybetmek","mezun olmak","elektrik kesilmek","burs almak","ağaç dikmek","yaygınlaşmak","üretmek","sigara içmek","yakalanmak","karşılaşmak","sulamak","uzatmak","birine alışmak","bir şeye alışmak","bir işe başlamak","birine benzemek","bir şeye ihtiyaç duymak","bir zorluğa dayanmak","bir işe başvurmak","bir konuda başarılı olmak","bir konuda başarısız olmak","bir projede rol almak","bir konuda söz sahibi olmak","bir etkinlikte yer almak","bir şeyden vazgeçmek","bir şeyden yararlanmak","bir kaynaktan faydalanmak","birinden sorumlu olmak","bir olaydan kaynaklanmak","birçok parçadan oluşmak","birini korumak","bir planı değiştirmek","bir problemi çözmek","bir hedefi başarmak","bir görevi tamamlamak","bir geleneği sürdürmek","bir ekibi yönetmek","birini etkilemek","birini desteklemek","bir toplantıyı ertelemek","bir projeyi gerçekleştirmek","bir ayrıntıyı göz ardı etmek","bir engelle mücadele etmek","tüketmek","ertelemek","çözülmek","sığmak","kolaylaşmak","yerleştirmek","çarpmak"],"order":28},
 {"key":"thinking","label":"Thinking & Deciding","terms":["bilmek","düşünmek","hatırlamak","unutmak","anlamak","öğrenmek","karar vermek","planlamak","tercih etmek","seçmek","merak etmek","inanmak","tanımak","belirlemek","istemek","denemek","kontrol etmek","çözmek","beyin","rüya","doğru","yanlış","plan","emin","fikir","sanmak","mantık","vazgeçmek","fırsat","avantaj","kültür","hayat","kuruluş savaşı","cumhuriyet","buluş","amaç","silah","karşılaştırma","üstünlük","birine güvenmek","bir şeye inanmak","bir şeye dikkat etmek","bir şeye önem vermek","bir karara karşı çıkmak","bir konuya odaklanmak","bir konuda tereddüt etmek","bir konuda yoğunlaşmak","bir şeyi anlamak","bir konuyu araştırmak","bir belgeyi incelemek","seçenekleri değerlendirmek","iki şeyi karşılaştırmak","bir hatayı fark etmek","bir olayı hatırlamak","bir randevuyu unutmak","bir fikri savunmak","bir davranışı eleştirmek","bir iddiayı kanıtlamak","bir sonucu tahmin etmek","bir etkinliği planlamak","bir durumu gözlemlemek","bir konuyu sorgulamak","bir gerçeği ortaya çıkarmak","bir konuyu ele almak","bir ihtimali göz önünde bulundurmak","bir şeyden ders çıkarmak","bir konuya öncelik vermek","bir belgeyi gözden geçirmek","bir durumdan haberdar olmak","bir şeyi hesaba katmak","bir şeye karşı koymak","bir gerçeğin farkına varmak","anlam","olasılık","değerlendirmek","özgürlük"],"order":29},
 {"key":"describing","label":"Describing Things","terms":["eski","küçük","çok","güzel","ucuz","pahalı","sıcak","soğuk","hızlı","zor","geniş","açık","kapalı","dolu","boş","kuru","ıslak","uzak","bozuk","tenha","kalabalık","hareketli","lezzetli","eğlenceli","yorucu","monoton","harika","uygun","meşgul","organik","iyi","kötü","değişik","yeni","yavaş","çabuk","kıymetli","temiz","kirli","mükemmel","berbat","minik","aynı","sert","yumuşak","ağır","hafif","önemli","önemsiz","tehlikeli","gürültü","gürültülü","canlı","özgün","çok çeşitli","büyük","az","yüksek","alçak","kolay","son","dar","yakın","pozitif","eksi","sıkıcı","sıkışık","yamuk","düz","metre kare","sorunlu","problemli","kıvırcık","dalgalı","özel","uğurlu","şanslı","kesik","korkutucu","ürkütücü","mümkün","tuhaf","yoğun","eksik","fazla","küçülmek","ferah","güncel","kel","ilginç","ayrı","benzemek","sessiz","tarihi","en meşhur","farklı","çağdaş","dengesiz","ölçülü","genel","faydalı","ince","kalın","yararlı","kullanışlı"],"order":30},
 {"key":"littlewords","label":"Little Words","terms":["bu","o","onlar","kimse","bazı","bütün","çok","mesela","yalnız","arası","kadar","önce","sonra","acaba","vardı","yoktu","ne var","ne yok","genellikle","sık sık","neyse ki","maalesef","diğer","aynı","gerek","çoğunlukla","hâlâ","neyse","henüz","bu yüzden","ayrıca","tek tek","buna rağmen","sonunda","ise","birkaç","olur","böyle","sanki","hakkında","bu kadar","yani","nihayet","asla","kendi","beraber","birden","hepsi","aslında","zorunda","mecbur","yaklaşık","yeter","yanlışlıkla","yeniden","bu sırada","aynı zamanda","yoksa","şart","birlikte","senin yüzünden","senin sayende","birimiz","ikimiz","üçümüz","hepimiz","hiç birimiz","dahil değil","bunun yerine"],"order":31},
@@ -3473,8 +3474,8 @@ topics: [
 ]
 };
 setDictionary(DICTIONARY.verbs, DICTIONARY.nonverbs, DICTIONARY.topics);
-function caseTagsHTML(inf){
-  const cases = CASE_INFO[inf];
+function caseTagsHTML(v){
+  const cases = CASE_INFO[typeof v==="string" ? `verb:${v}` : v.key];
   if(!cases) return "";
   return `<div class="case-notes">${cases.map(x=>`<div class="case-note"><b>${x.c}:</b> <em>${x.ex}</em> <em>${x.en}</em></div>`).join("")}</div>`;
 }
@@ -4557,8 +4558,8 @@ function renderVerbModal(){
   document.getElementById("verbModalBody").innerHTML =
     [...TENSES, ...COMPOUNDS].map(section).join("");
 }
-function openVerbModal(inf){
-  const v = VERBS.find(x=>x.inf===inf);
+function openVerbModal(ref){
+  const v = VERBS.find(x=>x.key===ref) || VERBS.find(x=>x.inf===ref);
   if(!v) return;
   vm.verb = v; paintExcludeButton(); vm.neg = false; vm.q = false; vm.ability = false; vm.en = false;
   document.getElementById("verbModalTitle").textContent = v.inf;
@@ -4605,7 +4606,7 @@ document.getElementById("refPanel").addEventListener("click", e=>{
   if(title){ toggleHiddenList(title.dataset.group); return; }
   const row = e.target.closest(".verb-row");
   if(!row) return;
-  openVerbModal(row.dataset.inf);
+  openVerbModal(row.dataset.key);
 });
 document.getElementById("nonverbRefPanel").addEventListener("click", e=>{
   const title = e.target.closest(".ref-page-title");
@@ -4635,7 +4636,7 @@ function refreshAfterHiddenChange(){
 function unhideWord(key){ state.hidden.delete(key); refreshAfterHiddenChange(); }
 document.getElementById("refPanel").addEventListener("keydown", e=>{
   const row = e.target.closest && e.target.closest(".verb-row");
-  if(row && (e.key==="Enter" || e.key===" ")){ e.preventDefault(); openVerbModal(row.dataset.inf); }
+  if(row && (e.key==="Enter" || e.key===" ")){ e.preventDefault(); openVerbModal(row.dataset.key); }
 });
 // Positive / Negative is a side-to-side switch. Question and Ability: each on or off, together if you like.
 function paintVerbSwitches(){
@@ -4848,7 +4849,7 @@ function chooseSearchResult(i){
   if(!it || it.kind!=="verb") return;
   closeSearchResults();
   document.getElementById("gsearchInput").blur();
-  openVerbModal(it.tr);
+  openVerbModal(it.key || it.tr);
 }
 (function setupSearch(){
   const input = document.getElementById("gsearchInput"), box = document.getElementById("gsearchResults");
@@ -5393,7 +5394,7 @@ function vocabItemDetail(item){
   if(item.kind==="verb"){
     const v = VERBS[item.idx];
     const chunk = v.bonusChunkKey && VERB_BONUS_CHUNKS.find(c=>c.key===v.bonusChunkKey);
-    return {inf:v.inf, gloss:v.vocabGloss, tag: chunk ? chunk.label : VERB_PAGE_TAG[v.page] || "Derste", caseNotes: caseTagsHTML(v.inf)};
+    return {inf:v.inf, gloss:v.vocabGloss, tag: chunk ? chunk.label : VERB_PAGE_TAG[v.page] || "Derste", caseNotes: caseTagsHTML(v)};
   }
   const nv = NONVERBS[item.idx];
   // Tag with the 25-word group, e.g. "A1 Listede 26-50".
@@ -6687,7 +6688,7 @@ function saveCasesSettings(){
 // Every verb example that marks a case with <b>…</b> (the plain "örnek" ones have no case to practise).
 function caseSentences(){
   const out = [];
-  VERBS.forEach(v=>(CASE_INFO[v.inf]||[]).forEach(c=>{
+  VERBS.forEach(v=>(CASE_INFO[v.key]||[]).forEach(c=>{
     if(!c.ex || c.ex.indexOf("<b>")===-1) return;
     // "akuzatif + datif" counts for either of the two.
     if(!c.c.split(" + ").some(k=>cases.sel.has(k))) return;
@@ -7509,9 +7510,9 @@ function showFeedback(correct){
   const {answer, gloss, verb, personIdx} = state.current;
   const targetText = state.mode==="tr2en" ? gloss : `${PERSONS[personIdx]} ${answer.trim()}`;
   if(correct){
-    fb.innerHTML = `Doğru! Nice work.<span class="correct-answer">${targetText}</span>${caseTagsHTML(verb.inf)}`;
+    fb.innerHTML = `Doğru! Nice work.<span class="correct-answer">${targetText}</span>${caseTagsHTML(verb)}`;
   } else {
-    fb.innerHTML = `Not quite. ${state.mode==="tr2en"?"A good answer:":"Correct answer:"}<span class="correct-answer">${targetText}</span>${caseTagsHTML(verb.inf)}`;
+    fb.innerHTML = `Not quite. ${state.mode==="tr2en"?"A good answer:":"Correct answer:"}<span class="correct-answer">${targetText}</span>${caseTagsHTML(verb)}`;
   }
   setPrimaryButtonMode("next");
 }
@@ -7529,7 +7530,7 @@ function revealAnswer(){
   const {personIdx} = state.current;
   fb.innerHTML = (state.mode==="tr2en"
     ? `Meaning:<span class="correct-answer">${state.current.gloss}</span>`
-    : `Answer:<span class="correct-answer">${PERSONS[personIdx]} ${state.current.answer.trim()}</span>`) + caseTagsHTML(state.current.verb.inf);
+    : `Answer:<span class="correct-answer">${PERSONS[personIdx]} ${state.current.answer.trim()}</span>`) + caseTagsHTML(state.current.verb);
   setPrimaryButtonMode("next");
 }
 
