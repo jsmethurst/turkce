@@ -1,6 +1,6 @@
 TÜRKÇE — SÖZLÜK
 
-478 verbs · 1321 non-verbs · 40 topics
+480 verbs · 1322 non-verbs · 40 topics
 
 ============================================================
 FİİLLER (VERBS)
@@ -997,7 +997,7 @@ soğumak                   to cool down
 sığmak                    to fit in something
     datif: Bu kitap çantama sığıyor.  (This book fits in my bag.)
 
-A2 DERSTE 51-65
+A2 DERSTE 51-67
 ---------------
 değerlendirmek            to evaluate
     akuzatif: Teklifi değerlendiriyorum.  (I'm evaluating the proposal.)
@@ -1029,6 +1029,10 @@ asmak                     to hang
     akuzatif: Tabloyu duvara asıyorum.  (I'm hanging the picture on the wall.)
 esmek                     to blow
     örnek: Rüzgâr esiyor.  (The wind is blowing.)
+kocamak                   to grow old and frail (archaic)
+    örnek: Babam kocadı.  (My father has grown old.)
+tebrik etmek              to congratulate
+    akuzatif: Arkadaşımı tebrik ediyorum.  (I'm congratulating my friend.)
 
 
 ============================================================
@@ -2510,7 +2514,7 @@ göbek                     belly
 imkânsız                  impossible
 petek                     honeycomb
 
-A2 DERSTE 151-158
+A2 DERSTE 151-159
 -----------------
 evlilik yıldönümü         wedding anniversary
 ölüm yıldönümü            death anniversary
@@ -2520,6 +2524,7 @@ bedensel sağlık           physical health
 zihinsel sağlık           mental health
 dayanıklı                 durable
 lodos                     southwesterly wind
+Bir yastıkta kocayın      may you grow old together! (on one pillow)
 
 
 ============================================================
@@ -2540,7 +2545,7 @@ Time & Schedule
 
 Politeness & Fillers
 --------------------
-buyurun, geçmiş olsun, affedersiniz, rica ederim, teşekkürler, lütfen, afiyet olsun, sağol, bir şey değil, hoş geldiniz, hoş bulduk, güle güle, iyi günler, maalesef, acaba, görüşürüz, ne haber, teşekkür ederim, sıhhatler olsun, her şey yolunda, ellerine sağlık, selam vermek
+buyurun, geçmiş olsun, affedersiniz, rica ederim, teşekkürler, lütfen, afiyet olsun, sağol, bir şey değil, hoş geldiniz, hoş bulduk, güle güle, iyi günler, maalesef, acaba, görüşürüz, ne haber, teşekkür ederim, sıhhatler olsun, her şey yolunda, ellerine sağlık, selam vermek, Bir yastıkta kocayın
 
 People & Professions
 --------------------
@@ -2624,11 +2629,11 @@ fırçalamak, uyanmak, kalkmak, yıkamak, diş fırçalamak, taramak, kurulanmak
 
 Health & Body
 -------------
-hasta, hastalık, ateş, doktor, hastane, dişçi, dişçiye gitmek, geçmiş olsun, beyin, kan, beden, sağlıklı olmak, spor yapmak, yorulmak, doğmak, büyümek, ölmek, ilaç, yaralı, sağlıklı, sağlıksız, yaşlanmak, alın, karın, burun, ağız, hapşırmak, göğüs kafesi, baş, kafa, saç, çene, yanak, kulak, göz, kirpik, kaş, boyun, boğaz, omuz, kol, dirsek, bilek, ayak bileği, el, parmak, avuç, bacak, diz, ayak, topuk, sırt, bel, ayak parmağı, tırnak, dudak, dil, diş, kas, sakal, bıyık, göğüs, kucak, ağrı, başı ağrı, karnı ağrı, dişi ağrı, dizi ağrı, grip, hap, şurup, eczane, eczaneci, nezle, teşhiş, halsiz, şikayet, reçete, tedavi, ağrımak, acımak, hıçkırmak, nezle olmak, öksürmek, uykulu, termometre, işitme engelli, kilolu, diyet yapmak, cilt bakımı, göbekli, göbek, baston, bedensel sağlık, zihinsel sağlık, şişmek
+hasta, hastalık, ateş, doktor, hastane, dişçi, dişçiye gitmek, geçmiş olsun, beyin, kan, beden, sağlıklı olmak, spor yapmak, yorulmak, doğmak, büyümek, ölmek, ilaç, yaralı, sağlıklı, sağlıksız, yaşlanmak, alın, karın, burun, ağız, hapşırmak, göğüs kafesi, baş, kafa, saç, çene, yanak, kulak, göz, kirpik, kaş, boyun, boğaz, omuz, kol, dirsek, bilek, ayak bileği, el, parmak, avuç, bacak, diz, ayak, topuk, sırt, bel, ayak parmağı, tırnak, dudak, dil, diş, kas, sakal, bıyık, göğüs, kucak, ağrı, başı ağrı, karnı ağrı, dişi ağrı, dizi ağrı, grip, hap, şurup, eczane, eczaneci, nezle, teşhiş, halsiz, şikayet, reçete, tedavi, ağrımak, acımak, hıçkırmak, nezle olmak, öksürmek, uykulu, termometre, işitme engelli, kilolu, diyet yapmak, cilt bakımı, göbekli, göbek, baston, bedensel sağlık, zihinsel sağlık, şişmek, kocamak
 
 Talking & Communicating
 -----------------------
-konuşmak, söylemek, demek, sormak, soru sormak, cevaplamak, anlatmak, açıklamak, bahsetmek, dinlemek, duymak, anlamak, tekrar etmek, telefon etmek, mesaj atmak, göndermek, mektup, e-posta adresi, davet etmek, teklif etmek, yardım etmek, paylaşmak, tanışmak, görüşmek, buluşmak, buluşma, cümle, şaka, izin, emretmek, yollamak, seçim, izin vermek, karşı çıkmak, yasaklamak, bilgi, telgraf, telsiz telefon, işaret, yüksek ses, haberleşmek, sohbet etmek, mesajlaşmak, mektuplaşmak, selamlaşmak, boşver, birine yardım etmek, birine teşekkür etmek, birine izin vermek, bir soruya cevap vermek, birine davet göndermek, birine rastlamak, birine eşlik etmek, bir konuda ısrar etmek, bir durumdan şikâyet etmek, bir konudan bahsetmek, bir konuyu anlatmak, bir teklifi kabul etmek, bir daveti reddetmek, bir çözüm önermek, bir durumu açıklamak, bir konuda uzlaşmak, bir düşünceyi dile getirmek, dilemek, tanıtmak, seslenmek
+konuşmak, söylemek, demek, sormak, soru sormak, cevaplamak, anlatmak, açıklamak, bahsetmek, dinlemek, duymak, anlamak, tekrar etmek, telefon etmek, mesaj atmak, göndermek, mektup, e-posta adresi, davet etmek, teklif etmek, yardım etmek, paylaşmak, tanışmak, görüşmek, buluşmak, buluşma, cümle, şaka, izin, emretmek, yollamak, seçim, izin vermek, karşı çıkmak, yasaklamak, bilgi, telgraf, telsiz telefon, işaret, yüksek ses, haberleşmek, sohbet etmek, mesajlaşmak, mektuplaşmak, selamlaşmak, boşver, birine yardım etmek, birine teşekkür etmek, birine izin vermek, bir soruya cevap vermek, birine davet göndermek, birine rastlamak, birine eşlik etmek, bir konuda ısrar etmek, bir durumdan şikâyet etmek, bir konudan bahsetmek, bir konuyu anlatmak, bir teklifi kabul etmek, bir daveti reddetmek, bir çözüm önermek, bir durumu açıklamak, bir konuda uzlaşmak, bir düşünceyi dile getirmek, dilemek, tanıtmak, seslenmek, tebrik etmek
 
 Coming & Going
 --------------

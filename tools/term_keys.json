@@ -2,6 +2,7 @@
  "keys": [
   "nonverb:Aralık",
   "nonverb:Ağustos",
+  "nonverb:Bir yastıkta kocayın",
   "nonverb:Buenos Aires",
   "nonverb:Cuma",
   "nonverb:Cumartesi",
@@ -1577,6 +1578,7 @@
   "verb:kilitlemek",
   "verb:kiralamak",
   "verb:kiralanmak",
+  "verb:kocamak",
   "verb:koklamak",
   "verb:kokmak",
   "verb:kolaylaşmak",
@@ -1675,6 +1677,7 @@
   "verb:tavsiye etmek",
   "verb:taşımak",
   "verb:taşınmak",
+  "verb:tebrik etmek",
   "verb:teklif etmek",
   "verb:tekrar etmek",
   "verb:telefon etmek",
