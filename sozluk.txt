@@ -1,6 +1,6 @@
 TÜRKÇE — SÖZLÜK
 
-484 verbs · 1334 non-verbs · 40 topics
+505 verbs · 1347 non-verbs · 40 topics
 
 ============================================================
 FİİLLER (VERBS)
@@ -997,7 +997,7 @@ soğumak                   to cool down
 sığmak                    to fit in something
     datif: Bu kitap çantama sığıyor.  (This book fits in my bag.)
 
-A2 DERSTE 51-71
+A2 DERSTE 51-75
 ---------------
 değerlendirmek            to evaluate
     akuzatif: Teklifi değerlendiriyorum.  (I'm evaluating the proposal.)
@@ -1041,6 +1041,51 @@ beslenmek                 to eat (to feed oneself)
     örnek: Sağlıklı besleniyorum.  (I eat healthily.)
 çabalamak                 to strive / try hard
     örnek: Çok çabalıyorum.  (I'm trying hard.)
+çağrıştırmak              to bring to mind
+    akuzatif: Bu koku çocukluğu çağrıştırıyor.  (This smell brings childhood to mind.)
+röportaj yapmak           to conduct an interview
+    ile: Yazarla röportaj yapıyorum.  (I'm conducting an interview with the author.)
+muayene etmek             to examine (i.e. doctor)
+    akuzatif: Doktor hastayı muayene ediyor.  (The doctor is examining the patient.)
+ameliyat yapmak           to perform surgery
+    datif: Doktor hastaya ameliyat yapıyor.  (The doctor is performing surgery on the patient.)
+
+A2 DERSTE 76-92
+---------------
+teşhis koymak             to diagnose
+    datif: Doktor hastalığa teşhis koyuyor.  (The doctor is diagnosing the illness.)
+temsil etmek              to represent
+    akuzatif: Şirketi temsil ediyorum.  (I represent the company.)
+terlemek                  to sweat
+    örnek: Çok terliyorum.  (I'm sweating a lot.)
+kopya çekmek              to cheat / copy off of someone
+    ablatif: Arkadaştan kopya çekiyor.  (He's copying off his friend.)
+soymak                    to peel
+    akuzatif: Patatesi soyuyorum.  (I'm peeling the potato.)
+eritmek                   to melt
+    akuzatif: Çikolatayı eritiyorum.  (I'm melting the chocolate.)
+doğramak                  to chop
+    akuzatif: Soğanı doğruyorum.  (I'm chopping the onion.)
+dilimlemek                to slice
+    akuzatif: Ekmeği dilimliyorum.  (I'm slicing the bread.)
+kaynatmak                 to boil (water)
+    akuzatif: Suyu kaynatıyorum.  (I'm boiling the water.)
+kızartmak                 to fry
+    akuzatif: Patatesleri kızartıyorum.  (I'm frying the potatoes.)
+haşlamak                  to boil (food in water)
+    akuzatif: Yumurtayı haşlıyorum.  (I'm boiling the egg.)
+fırınlamak                to bake (something)
+    akuzatif: Tavuğu fırınlıyorum.  (I'm baking the chicken.)
+ısıtmak                   to warm (something)
+    akuzatif: Çorbayı ısıtıyorum.  (I'm warming the soup.)
+serpmek                   to sprinkle / scatter
+    akuzatif: Tuzu yemeğe serpiyorum.  (I'm sprinkling the salt on the food.)
+bekletmek                 to keep on hold / to keep someone waiting
+    akuzatif: Müşteriyi bekletiyorum.  (I'm keeping the customer waiting.)
+süzmek                    to strain
+    akuzatif: Çayı süzüyorum.  (I'm straining the tea.)
+süslemek                  to decorate
+    akuzatif: Odayı süslüyorum.  (I'm decorating the room.)
 
 
 ============================================================
@@ -2522,7 +2567,7 @@ göbek                     belly
 imkânsız                  impossible
 petek                     honeycomb
 
-A2 DERSTE 151-171
+A2 DERSTE 151-175
 -----------------
 evlilik yıldönümü         wedding anniversary
 ölüm yıldönümü            death anniversary
@@ -2545,6 +2590,22 @@ kapüşon                   hood
 kapüşonlu                 hooded
 kar tanesi                snowflake
 tavla                     backgammon
+etçil                     carnivore
+otçul                     herbivore
+önlük                     apron
+beyaz önlük               doctor's white coat
+
+A2 DERSTE 176-184
+-----------------
+adliye                    courthouse
+anayasa                   constitution (document)
+zevkli                    enjoyable
+veli                      parent / guardian
+çekiç                     hammer
+rende                     grater
+soyacak                   peeler
+çırpma teli               whisk
+süs                       decoration / ornament
 
 
 ============================================================
@@ -2569,11 +2630,11 @@ buyurun, geçmiş olsun, affedersiniz, rica ederim, teşekkürler, lütfen, afiy
 
 People & Professions
 --------------------
-insan, kadın, erkek, çocuk, öğretmen, öğrenci, doktor, pilot, müdür, avukat, garson, oyuncu, futbolcu, şarkıcı, manken, şoför, kurye, ev hanımı, dağcı, dişçi, öğretim elemanı, turist, antikacı, müşteri, bekar, evli, yaşlı, Koreli, ad, soyad, soyadı, evlenmek, doktorlar, çocuklar, öğrenciler, insanlar, meslek, çiçekçi, İngiliz, kimse, emekli, usta, acemi, ağabey, abi, oğul, elektrikçi, hala, anne tarafı, teyze, dayı, anneanne, baba tarafı, amca, babaanne, dede, enişte, yenge, kuzen, kız, erkek kardeş, soy, karı-koca, onlar kardeş, abla, kız kardeş, komşu, akraba, yeğen, herkes, görümce, kayınço, balıkçı, veteriner, yazar, başkan, polis, hemşire, mühendis, asker, aşçı, çiftçi, kasiyer, terzi, mimar, sekreter, esnaf, fırıncı, kasap, ressam, müzisyen, yazılımcı, fotoğrafçı, çift, hırsız, muhasebeci, evsiz, köylü, ikiz, bankacı, aile fotoğrafı, yabancı, yerli turist, misafir, özgeçmiş, medeni durum, iş deneyimi, stajyer, filozof, profesör, mucit, grup, torunlar, takma ad
+insan, kadın, erkek, çocuk, öğretmen, öğrenci, doktor, pilot, müdür, avukat, garson, oyuncu, futbolcu, şarkıcı, manken, şoför, kurye, ev hanımı, dağcı, dişçi, öğretim elemanı, turist, antikacı, müşteri, bekar, evli, yaşlı, Koreli, ad, soyad, soyadı, evlenmek, doktorlar, çocuklar, öğrenciler, insanlar, meslek, çiçekçi, İngiliz, kimse, emekli, usta, acemi, ağabey, abi, oğul, elektrikçi, hala, anne tarafı, teyze, dayı, anneanne, baba tarafı, amca, babaanne, dede, enişte, yenge, kuzen, kız, erkek kardeş, soy, karı-koca, onlar kardeş, abla, kız kardeş, komşu, akraba, yeğen, herkes, görümce, kayınço, balıkçı, veteriner, yazar, başkan, polis, hemşire, mühendis, asker, aşçı, çiftçi, kasiyer, terzi, mimar, sekreter, esnaf, fırıncı, kasap, ressam, müzisyen, yazılımcı, fotoğrafçı, çift, hırsız, muhasebeci, evsiz, köylü, ikiz, bankacı, aile fotoğrafı, yabancı, yerli turist, misafir, özgeçmiş, medeni durum, iş deneyimi, stajyer, filozof, profesör, mucit, grup, torunlar, takma ad, veli
 
 Places & Buildings
 ------------------
-okul, sınıf, kütüphane, hastane, cami, banka, sinema, kafe, kafeterya, kantin, park, bahçe, şehir, üniversite, havaalanı, havalimanı, durak, market, manav, idari amirlik, halkla ilişkiler, okuma salonu, öğrenci işleri, bina, metropol, müze, okulda, sınıfta, hastanede, sinemada, sinema salonu, cadde, sokak, bu sokak, büfe, şirket, memleket, köy, yer, yerler, sur, devlet, meydan, köprü, tünel, kaldırım, postane, saha, şehir dışı, yurt, apartman, eğlence yeri, çiftlik, semt, valilik, sokak lokantası, neon ışıkları, saray, tarihi yer, Ziraat Bankası, havuz, kule, meclis, nükleer santral, bir yere ait olmak, bir şehirde yaşamak, bir yerde çalışmak, bir yerde oturmak, bir yerde bulunmak, bir yerde kalmak, bir yerde beklemek, bir yerde saklanmak, köşe bucak, buralarda, hayvanat bahçesi
+okul, sınıf, kütüphane, hastane, cami, banka, sinema, kafe, kafeterya, kantin, park, bahçe, şehir, üniversite, havaalanı, havalimanı, durak, market, manav, idari amirlik, halkla ilişkiler, okuma salonu, öğrenci işleri, bina, metropol, müze, okulda, sınıfta, hastanede, sinemada, sinema salonu, cadde, sokak, bu sokak, büfe, şirket, memleket, köy, yer, yerler, sur, devlet, meydan, köprü, tünel, kaldırım, postane, saha, şehir dışı, yurt, apartman, eğlence yeri, çiftlik, semt, valilik, sokak lokantası, neon ışıkları, saray, tarihi yer, Ziraat Bankası, havuz, kule, meclis, nükleer santral, bir yere ait olmak, bir şehirde yaşamak, bir yerde çalışmak, bir yerde oturmak, bir yerde bulunmak, bir yerde kalmak, bir yerde beklemek, bir yerde saklanmak, köşe bucak, buralarda, hayvanat bahçesi, adliye
 
 House & Furniture
 -----------------
@@ -2581,7 +2642,7 @@ masa, sandalye, koltuk, dolap, kanepe, yastık, sehpa, halı, duvar, oda, kitapl
 
 Kitchen & Food
 --------------
-mutfak, bardak, fincan, çorba, yemek, lezzetli, çilek, muz, domates, üzüm, zeytinyağı, reçel, ayran, yoğurt, şarap, kahve içmek, meyve suyu, organik, kek, süt, simit, tencere, tava, pişirmek, içmek, hazırlamak, demlemek, tatmak, kesmek, servis yapmak, sipariş vermek, rezervasyon yapmak, bahşiş, tuzlu, kuru yemekler, sulu yemekler, hafif yemek, çok çeşitli, acı, tatlı, ekşi, yağlı yemek, hazır yemek, taze yemek, doğalgaz, peynir, doymak, acıkmak, tabak, kaşık, çatal, bıçak, yumurta, tavuk, balık, salata, elma, armut, limon, karpuz, kavun, kiraz, şeftali, erik, incir, patates, salatalık, soğan, sarımsak, biber, patlıcan, havuç, kabak, ıspanak, fasulye, tuz, şeker, karabiber, baharat, un, bal, karıştırmak, dökmek, ceviz, buzdolabı, tereyağı, kuruyemiş, demet, fiske, kadeh, salkım, vişne, maydanoz, fındık, pul biber, salça, kıyma, asma yaprağı, süzgeç, mantarsız, buzsuz, limonlu, çoban salata, ezogelin çorbası, maden suyu, sütsüz, kafeinsiz, mutfak kültürü, soya sosu, hardal, jambon, nohut, ızgara, buğulama, mangal, ikram sırası, sarmak, yoğurmak, rendelemek, çırpmak, kavurmak, közlemek, matara, kavanoz, lahana, kaynamak, hamur işi, terazi, kurabiye, sap, kalan yemekleri, biberiye
+mutfak, bardak, fincan, çorba, yemek, lezzetli, çilek, muz, domates, üzüm, zeytinyağı, reçel, ayran, yoğurt, şarap, kahve içmek, meyve suyu, organik, kek, süt, simit, tencere, tava, pişirmek, içmek, hazırlamak, demlemek, tatmak, kesmek, servis yapmak, sipariş vermek, rezervasyon yapmak, bahşiş, tuzlu, kuru yemekler, sulu yemekler, hafif yemek, çok çeşitli, acı, tatlı, ekşi, yağlı yemek, hazır yemek, taze yemek, doğalgaz, peynir, doymak, acıkmak, tabak, kaşık, çatal, bıçak, yumurta, tavuk, balık, salata, elma, armut, limon, karpuz, kavun, kiraz, şeftali, erik, incir, patates, salatalık, soğan, sarımsak, biber, patlıcan, havuç, kabak, ıspanak, fasulye, tuz, şeker, karabiber, baharat, un, bal, karıştırmak, dökmek, ceviz, buzdolabı, tereyağı, kuruyemiş, demet, fiske, kadeh, salkım, vişne, maydanoz, fındık, pul biber, salça, kıyma, asma yaprağı, süzgeç, mantarsız, buzsuz, limonlu, çoban salata, ezogelin çorbası, maden suyu, sütsüz, kafeinsiz, mutfak kültürü, soya sosu, hardal, jambon, nohut, ızgara, buğulama, mangal, ikram sırası, sarmak, yoğurmak, rendelemek, çırpmak, kavurmak, közlemek, matara, kavanoz, lahana, kaynamak, hamur işi, terazi, kurabiye, sap, kalan yemekleri, biberiye, rende, soyacak, çırpma teli, soymak, eritmek, doğramak, dilimlemek, kaynatmak, kızartmak, haşlamak, fırınlamak, ısıtmak, serpmek, süzmek
 
 Transportation & Travel
 -----------------------
@@ -2589,7 +2650,7 @@ araba, uçak, dolmuş, vapur, motosiklet, trafik, yolculuk, tur, sahil, havaalan
 
 Electronics & Media
 -------------------
-bilgisayar, telefon, cep telefonu, televizyon, radyo, internet, kanal, dizi, haber, program, yayın akışı, çizgi film, magazin, komedi filmi, ana haber, spor programı, yemek programı, yarışma, çocuk programı, müzik programı, sinema filmi, yabancı sinema, tekrar, yayında, yayınlanmak, yayınlamak, izlemek, seyretmek, televizyon izlemek, televizyon seyretmek, fotoğraf, gazete, dergi, televizyon kanalı, televizyon programı, komedi, yüklemek, mesaj atmak, telefon etmek, e-posta adresi, gerilim, korku filmi, belgesel, bilim kurgu, dramatik, kahvaltı haberleri, tekerleme, görüntülü, sesi, kılıf, kumanda, anten, tuş, elektrik, şarkı, takip etmek, makale, altyazı, tablet, masal, teknoloji, dijital kanal, fıkra
+bilgisayar, telefon, cep telefonu, televizyon, radyo, internet, kanal, dizi, haber, program, yayın akışı, çizgi film, magazin, komedi filmi, ana haber, spor programı, yemek programı, yarışma, çocuk programı, müzik programı, sinema filmi, yabancı sinema, tekrar, yayında, yayınlanmak, yayınlamak, izlemek, seyretmek, televizyon izlemek, televizyon seyretmek, fotoğraf, gazete, dergi, televizyon kanalı, televizyon programı, komedi, yüklemek, mesaj atmak, telefon etmek, e-posta adresi, gerilim, korku filmi, belgesel, bilim kurgu, dramatik, kahvaltı haberleri, tekerleme, görüntülü, sesi, kılıf, kumanda, anten, tuş, elektrik, şarkı, takip etmek, makale, altyazı, tablet, masal, teknoloji, dijital kanal, fıkra, röportaj yapmak
 
 Personality & Appearance
 ------------------------
@@ -2597,7 +2658,7 @@ Personality & Appearance
 
 School & Study
 --------------
-sınav, soru, ders çalışmak, ödev, kurs, kursa gitmek, teneffüs, bölüm, kitaplar, kitap, kalem, tahta, defter, çanta, sözlük, kağıt, kareli kağıt, çizgili kağıt, cümle, fiil, isim, sıfat, fotokopi, okumak, yazmak, öğrenmek, öğretmek, anlamak, cevaplamak, tekrar etmek, tamamlamak, düzeltmek, açıklamak, çözmek, sırt çantası, doğru, yanlış, mezuniyet, tören, hata, hece, kapak, ders, tamlama, kural, virgül, harf, bant, zil, özne, lise, bilim, kalem ucu, silgi, yüksek lisans, bilgisayar becerisi, seminer, sınav kâğıdı, emir kipi, hikâye kipi, beden eğitimi, bir kursa katılmak, bir alanda uzmanlaşmak, bir alanda gelişmek, bir beceriyi geliştirmek, bir metni düzeltmek, ezberlemek, zamir, atasözü, odaklanmak
+sınav, soru, ders çalışmak, ödev, kurs, kursa gitmek, teneffüs, bölüm, kitaplar, kitap, kalem, tahta, defter, çanta, sözlük, kağıt, kareli kağıt, çizgili kağıt, cümle, fiil, isim, sıfat, fotokopi, okumak, yazmak, öğrenmek, öğretmek, anlamak, cevaplamak, tekrar etmek, tamamlamak, düzeltmek, açıklamak, çözmek, sırt çantası, doğru, yanlış, mezuniyet, tören, hata, hece, kapak, ders, tamlama, kural, virgül, harf, bant, zil, özne, lise, bilim, kalem ucu, silgi, yüksek lisans, bilgisayar becerisi, seminer, sınav kâğıdı, emir kipi, hikâye kipi, beden eğitimi, bir kursa katılmak, bir alanda uzmanlaşmak, bir alanda gelişmek, bir beceriyi geliştirmek, bir metni düzeltmek, ezberlemek, zamir, atasözü, odaklanmak, anayasa, kopya çekmek
 
 Shopping & Money
 ----------------
@@ -2609,7 +2670,7 @@ satranç, gitar çalmak, top oynamak, fotoğraf çekmek, hobi, koleksiyon, para�
 
 Common Verbs
 ------------
-olmak, yapmak, etmek, gitmek, gelmek, almak, vermek, görmek, bakmak, bilmek, istemek, söylemek, yaşamak, sevmek, bulmak, anlamak, parça
+olmak, yapmak, etmek, gitmek, gelmek, almak, vermek, görmek, bakmak, bilmek, istemek, söylemek, yaşamak, sevmek, bulmak, anlamak, parça, çekiç, süs
 
 Start, Finish & Wait
 --------------------
@@ -2621,7 +2682,7 @@ renkler, kırmızı, mavi, sarı, yeşil, turuncu, mor, pembe, kahverengi, siyah
 
 Clothes
 -------
-kıyafetler, üst giyim, tişört, kısa kollu, uzun kollu, kolsuz, gömlek, bluz, kazak, hırka, düğme, fermuar, ceket, yelek, fermuarlı yelek, düğmeli yelek, süveter, forma, alt giyim, tayt, pantolon, kot pantolon, şort, etek, eşofman, kemer, iç giyim, çorap, atlet, iç çamaşırı, elbise, tulum, pijama, bornoz, çizgili, kareli, beden, giymek, çıkarmak, aksesuar, bağcık, cırt cırt, deri, yaka, askı, yünlü, çıplak, kapüşon, kapüşonlu
+kıyafetler, üst giyim, tişört, kısa kollu, uzun kollu, kolsuz, gömlek, bluz, kazak, hırka, düğme, fermuar, ceket, yelek, fermuarlı yelek, düğmeli yelek, süveter, forma, alt giyim, tayt, pantolon, kot pantolon, şort, etek, eşofman, kemer, iç giyim, çorap, atlet, iç çamaşırı, elbise, tulum, pijama, bornoz, çizgili, kareli, beden, giymek, çıkarmak, aksesuar, bağcık, cırt cırt, deri, yaka, askı, yünlü, çıplak, kapüşon, kapüşonlu, önlük, beyaz önlük
 
 Shoes & Winter Wear
 -------------------
@@ -2633,7 +2694,7 @@ takılar, özel takılar, küpe, yüzük, alyans, kolye, bileklik, bilezik, halh
 
 Nature & Outdoors
 -----------------
-hava, deniz, sahil, yağmur, sıcak, soğuk, buz, kuru, ıslak, ağaç, kuş, çiçekler, bitki, toprak, kum, hayvan, boğa, yakmak, ateşi yakmak, söndürmek, beslemek, koklamak, ıslanmak, üşümek, buhar, dalga, dal, sivrisinek, kelebek, akmak, ada, yaprak, dünya, fare, evcil hayvan, doğa, tarla, orman, çimen, ayı, kanat, güvercin, menekşe, köpek tüyü, doğal ürünler, kıta, zirve, tsunami, şiddet, çevre, fidan, akrep, kuş yemi, sinek, canlılar, martı, oksijen, yünlü mamut, solmak, böğürtlen, diken, petek
+hava, deniz, sahil, yağmur, sıcak, soğuk, buz, kuru, ıslak, ağaç, kuş, çiçekler, bitki, toprak, kum, hayvan, boğa, yakmak, ateşi yakmak, söndürmek, beslemek, koklamak, ıslanmak, üşümek, buhar, dalga, dal, sivrisinek, kelebek, akmak, ada, yaprak, dünya, fare, evcil hayvan, doğa, tarla, orman, çimen, ayı, kanat, güvercin, menekşe, köpek tüyü, doğal ürünler, kıta, zirve, tsunami, şiddet, çevre, fidan, akrep, kuş yemi, sinek, canlılar, martı, oksijen, yünlü mamut, solmak, böğürtlen, diken, petek, etçil, otçul
 
 Here, There & Directions
 ------------------------
@@ -2649,11 +2710,11 @@ fırçalamak, uyanmak, kalkmak, yıkamak, diş fırçalamak, taramak, kurulanmak
 
 Health & Body
 -------------
-hasta, hastalık, ateş, doktor, hastane, dişçi, dişçiye gitmek, geçmiş olsun, beyin, kan, beden, sağlıklı olmak, spor yapmak, yorulmak, doğmak, büyümek, ölmek, ilaç, yaralı, sağlıklı, sağlıksız, yaşlanmak, alın, karın, burun, ağız, hapşırmak, göğüs kafesi, baş, kafa, saç, çene, yanak, kulak, göz, kirpik, kaş, boyun, boğaz, omuz, kol, dirsek, bilek, ayak bileği, el, parmak, avuç, bacak, diz, ayak, topuk, sırt, bel, ayak parmağı, tırnak, dudak, dil, diş, kas, sakal, bıyık, göğüs, kucak, ağrı, başı ağrı, karnı ağrı, dişi ağrı, dizi ağrı, grip, hap, şurup, eczane, eczaneci, nezle, teşhiş, halsiz, şikayet, reçete, tedavi, ağrımak, acımak, hıçkırmak, nezle olmak, öksürmek, uykulu, termometre, işitme engelli, kilolu, diyet yapmak, cilt bakımı, göbekli, göbek, baston, bedensel sağlık, zihinsel sağlık, şişmek, kocamak, kas yapmak, beslenmek
+hasta, hastalık, ateş, doktor, hastane, dişçi, dişçiye gitmek, geçmiş olsun, beyin, kan, beden, sağlıklı olmak, spor yapmak, yorulmak, doğmak, büyümek, ölmek, ilaç, yaralı, sağlıklı, sağlıksız, yaşlanmak, alın, karın, burun, ağız, hapşırmak, göğüs kafesi, baş, kafa, saç, çene, yanak, kulak, göz, kirpik, kaş, boyun, boğaz, omuz, kol, dirsek, bilek, ayak bileği, el, parmak, avuç, bacak, diz, ayak, topuk, sırt, bel, ayak parmağı, tırnak, dudak, dil, diş, kas, sakal, bıyık, göğüs, kucak, ağrı, başı ağrı, karnı ağrı, dişi ağrı, dizi ağrı, grip, hap, şurup, eczane, eczaneci, nezle, teşhiş, halsiz, şikayet, reçete, tedavi, ağrımak, acımak, hıçkırmak, nezle olmak, öksürmek, uykulu, termometre, işitme engelli, kilolu, diyet yapmak, cilt bakımı, göbekli, göbek, baston, bedensel sağlık, zihinsel sağlık, şişmek, kocamak, kas yapmak, beslenmek, muayene etmek, ameliyat yapmak, teşhis koymak, terlemek
 
 Talking & Communicating
 -----------------------
-konuşmak, söylemek, demek, sormak, soru sormak, cevaplamak, anlatmak, açıklamak, bahsetmek, dinlemek, duymak, anlamak, tekrar etmek, telefon etmek, mesaj atmak, göndermek, mektup, e-posta adresi, davet etmek, teklif etmek, yardım etmek, paylaşmak, tanışmak, görüşmek, buluşmak, buluşma, cümle, şaka, izin, emretmek, yollamak, seçim, izin vermek, karşı çıkmak, yasaklamak, bilgi, telgraf, telsiz telefon, işaret, yüksek ses, haberleşmek, sohbet etmek, mesajlaşmak, mektuplaşmak, selamlaşmak, boşver, birine yardım etmek, birine teşekkür etmek, birine izin vermek, bir soruya cevap vermek, birine davet göndermek, birine rastlamak, birine eşlik etmek, bir konuda ısrar etmek, bir durumdan şikâyet etmek, bir konudan bahsetmek, bir konuyu anlatmak, bir teklifi kabul etmek, bir daveti reddetmek, bir çözüm önermek, bir durumu açıklamak, bir konuda uzlaşmak, bir düşünceyi dile getirmek, dilemek, tanıtmak, seslenmek, tebrik etmek
+konuşmak, söylemek, demek, sormak, soru sormak, cevaplamak, anlatmak, açıklamak, bahsetmek, dinlemek, duymak, anlamak, tekrar etmek, telefon etmek, mesaj atmak, göndermek, mektup, e-posta adresi, davet etmek, teklif etmek, yardım etmek, paylaşmak, tanışmak, görüşmek, buluşmak, buluşma, cümle, şaka, izin, emretmek, yollamak, seçim, izin vermek, karşı çıkmak, yasaklamak, bilgi, telgraf, telsiz telefon, işaret, yüksek ses, haberleşmek, sohbet etmek, mesajlaşmak, mektuplaşmak, selamlaşmak, boşver, birine yardım etmek, birine teşekkür etmek, birine izin vermek, bir soruya cevap vermek, birine davet göndermek, birine rastlamak, birine eşlik etmek, bir konuda ısrar etmek, bir durumdan şikâyet etmek, bir konudan bahsetmek, bir konuyu anlatmak, bir teklifi kabul etmek, bir daveti reddetmek, bir çözüm önermek, bir durumu açıklamak, bir konuda uzlaşmak, bir düşünceyi dile getirmek, dilemek, tanıtmak, seslenmek, tebrik etmek, temsil etmek
 
 Coming & Going
 --------------
@@ -2661,15 +2722,15 @@ gitmek, gelmek, dönmek, geri dönmek, çıkmak, dışarı çıkmak, girmek, ge�
 
 Everyday Actions
 ----------------
-açmak, kapatmak, açılmak, kapanmak, koymak, getirmek, götürmek, taşımak, tutmak, kaldırmak, kesmek, eklemek, kırmak, kırılmak, çekmek, bırakmak, bulmak, aramak, kullanmak, göstermek, vermek, almak, kilitlemek, dokunmak, toplamak, değiştirmek, değişmek, çalıştırmak, çalmak, katlamak, birikmek, savaşmak, dövüşmek, eşleştirmek, dirsek atmak, ayırmak, yakalamak, uçmak, vurmak, düşürmek, boşaltmak, saklamak, bastırmak, imzalamak, onaylamak, reddetmek, tavsiye etmek, saldırmak, savunmak, korumak, engellemek, tamir etmek, montaj, montaj yapmak, edinmek, edilmek, zorunda kalmak, mecbur kalmak, çatlamak, yanmak, koparmak, kokmak, karışmak, basmak, öpmek, gerekmek, silmek, okşamak, zarar vermek, destek olmak, süt sağmak, havlamak, dilek tutmak, patlamak, hayatını kaybetmek, mezun olmak, elektrik kesilmek, burs almak, ağaç dikmek, yaygınlaşmak, üretmek, sigara içmek, yakalanmak, karşılaşmak, sulamak, uzatmak, birine alışmak, bir şeye alışmak, bir işe başlamak, birine benzemek, bir şeye ihtiyaç duymak, bir zorluğa dayanmak, bir işe başvurmak, bir konuda başarılı olmak, bir konuda başarısız olmak, bir projede rol almak, bir konuda söz sahibi olmak, bir etkinlikte yer almak, bir şeyden vazgeçmek, bir şeyden yararlanmak, bir kaynaktan faydalanmak, birinden sorumlu olmak, bir olaydan kaynaklanmak, birçok parçadan oluşmak, birini korumak, bir planı değiştirmek, bir problemi çözmek, bir hedefi başarmak, bir görevi tamamlamak, bir geleneği sürdürmek, bir ekibi yönetmek, birini etkilemek, birini desteklemek, bir toplantıyı ertelemek, bir projeyi gerçekleştirmek, bir ayrıntıyı göz ardı etmek, bir engelle mücadele etmek, tüketmek, ertelemek, çözülmek, sığmak, kolaylaşmak, yerleştirmek, çarpmak, asmak
+açmak, kapatmak, açılmak, kapanmak, koymak, getirmek, götürmek, taşımak, tutmak, kaldırmak, kesmek, eklemek, kırmak, kırılmak, çekmek, bırakmak, bulmak, aramak, kullanmak, göstermek, vermek, almak, kilitlemek, dokunmak, toplamak, değiştirmek, değişmek, çalıştırmak, çalmak, katlamak, birikmek, savaşmak, dövüşmek, eşleştirmek, dirsek atmak, ayırmak, yakalamak, uçmak, vurmak, düşürmek, boşaltmak, saklamak, bastırmak, imzalamak, onaylamak, reddetmek, tavsiye etmek, saldırmak, savunmak, korumak, engellemek, tamir etmek, montaj, montaj yapmak, edinmek, edilmek, zorunda kalmak, mecbur kalmak, çatlamak, yanmak, koparmak, kokmak, karışmak, basmak, öpmek, gerekmek, silmek, okşamak, zarar vermek, destek olmak, süt sağmak, havlamak, dilek tutmak, patlamak, hayatını kaybetmek, mezun olmak, elektrik kesilmek, burs almak, ağaç dikmek, yaygınlaşmak, üretmek, sigara içmek, yakalanmak, karşılaşmak, sulamak, uzatmak, birine alışmak, bir şeye alışmak, bir işe başlamak, birine benzemek, bir şeye ihtiyaç duymak, bir zorluğa dayanmak, bir işe başvurmak, bir konuda başarılı olmak, bir konuda başarısız olmak, bir projede rol almak, bir konuda söz sahibi olmak, bir etkinlikte yer almak, bir şeyden vazgeçmek, bir şeyden yararlanmak, bir kaynaktan faydalanmak, birinden sorumlu olmak, bir olaydan kaynaklanmak, birçok parçadan oluşmak, birini korumak, bir planı değiştirmek, bir problemi çözmek, bir hedefi başarmak, bir görevi tamamlamak, bir geleneği sürdürmek, bir ekibi yönetmek, birini etkilemek, birini desteklemek, bir toplantıyı ertelemek, bir projeyi gerçekleştirmek, bir ayrıntıyı göz ardı etmek, bir engelle mücadele etmek, tüketmek, ertelemek, çözülmek, sığmak, kolaylaşmak, yerleştirmek, çarpmak, asmak, bekletmek, süslemek
 
 Thinking & Deciding
 -------------------
-bilmek, düşünmek, hatırlamak, unutmak, anlamak, öğrenmek, karar vermek, planlamak, tercih etmek, seçmek, merak etmek, inanmak, tanımak, belirlemek, istemek, denemek, kontrol etmek, çözmek, beyin, rüya, doğru, yanlış, plan, emin, fikir, sanmak, mantık, vazgeçmek, fırsat, avantaj, kültür, hayat, kuruluş savaşı, cumhuriyet, buluş, amaç, silah, karşılaştırma, üstünlük, birine güvenmek, bir şeye inanmak, bir şeye dikkat etmek, bir şeye önem vermek, bir karara karşı çıkmak, bir konuya odaklanmak, bir konuda tereddüt etmek, bir konuda yoğunlaşmak, bir şeyi anlamak, bir konuyu araştırmak, bir belgeyi incelemek, seçenekleri değerlendirmek, iki şeyi karşılaştırmak, bir hatayı fark etmek, bir olayı hatırlamak, bir randevuyu unutmak, bir fikri savunmak, bir davranışı eleştirmek, bir iddiayı kanıtlamak, bir sonucu tahmin etmek, bir etkinliği planlamak, bir durumu gözlemlemek, bir konuyu sorgulamak, bir gerçeği ortaya çıkarmak, bir konuyu ele almak, bir ihtimali göz önünde bulundurmak, bir şeyden ders çıkarmak, bir konuya öncelik vermek, bir belgeyi gözden geçirmek, bir durumdan haberdar olmak, bir şeyi hesaba katmak, bir şeye karşı koymak, bir gerçeğin farkına varmak, anlam, olasılık, değerlendirmek, özgürlük, hedeflere ulaşmak
+bilmek, düşünmek, hatırlamak, unutmak, anlamak, öğrenmek, karar vermek, planlamak, tercih etmek, seçmek, merak etmek, inanmak, tanımak, belirlemek, istemek, denemek, kontrol etmek, çözmek, beyin, rüya, doğru, yanlış, plan, emin, fikir, sanmak, mantık, vazgeçmek, fırsat, avantaj, kültür, hayat, kuruluş savaşı, cumhuriyet, buluş, amaç, silah, karşılaştırma, üstünlük, birine güvenmek, bir şeye inanmak, bir şeye dikkat etmek, bir şeye önem vermek, bir karara karşı çıkmak, bir konuya odaklanmak, bir konuda tereddüt etmek, bir konuda yoğunlaşmak, bir şeyi anlamak, bir konuyu araştırmak, bir belgeyi incelemek, seçenekleri değerlendirmek, iki şeyi karşılaştırmak, bir hatayı fark etmek, bir olayı hatırlamak, bir randevuyu unutmak, bir fikri savunmak, bir davranışı eleştirmek, bir iddiayı kanıtlamak, bir sonucu tahmin etmek, bir etkinliği planlamak, bir durumu gözlemlemek, bir konuyu sorgulamak, bir gerçeği ortaya çıkarmak, bir konuyu ele almak, bir ihtimali göz önünde bulundurmak, bir şeyden ders çıkarmak, bir konuya öncelik vermek, bir belgeyi gözden geçirmek, bir durumdan haberdar olmak, bir şeyi hesaba katmak, bir şeye karşı koymak, bir gerçeğin farkına varmak, anlam, olasılık, değerlendirmek, özgürlük, hedeflere ulaşmak, çağrıştırmak
 
 Describing Things
 -----------------
-eski, küçük, çok, güzel, ucuz, pahalı, sıcak, soğuk, hızlı, zor, geniş, açık, kapalı, dolu, boş, kuru, ıslak, uzak, bozuk, tenha, kalabalık, hareketli, lezzetli, eğlenceli, yorucu, monoton, harika, uygun, meşgul, organik, iyi, kötü, değişik, yeni, yavaş, çabuk, kıymetli, temiz, kirli, mükemmel, berbat, minik, aynı, sert, yumuşak, ağır, hafif, önemli, önemsiz, tehlikeli, gürültü, gürültülü, canlı, özgün, çok çeşitli, büyük, az, yüksek, alçak, kolay, son, dar, yakın, pozitif, eksi, sıkıcı, sıkışık, yamuk, düz, metre kare, sorunlu, problemli, kıvırcık, dalgalı, özel, uğurlu, şanslı, kesik, korkutucu, ürkütücü, mümkün, tuhaf, yoğun, eksik, fazla, küçülmek, ferah, güncel, kel, ilginç, ayrı, benzemek, sessiz, tarihi, en meşhur, farklı, çağdaş, dengesiz, ölçülü, genel, faydalı, ince, kalın, yararlı, kullanışlı, imkânsız, dayanıklı, sıradan, özellik, uyumlu
+eski, küçük, çok, güzel, ucuz, pahalı, sıcak, soğuk, hızlı, zor, geniş, açık, kapalı, dolu, boş, kuru, ıslak, uzak, bozuk, tenha, kalabalık, hareketli, lezzetli, eğlenceli, yorucu, monoton, harika, uygun, meşgul, organik, iyi, kötü, değişik, yeni, yavaş, çabuk, kıymetli, temiz, kirli, mükemmel, berbat, minik, aynı, sert, yumuşak, ağır, hafif, önemli, önemsiz, tehlikeli, gürültü, gürültülü, canlı, özgün, çok çeşitli, büyük, az, yüksek, alçak, kolay, son, dar, yakın, pozitif, eksi, sıkıcı, sıkışık, yamuk, düz, metre kare, sorunlu, problemli, kıvırcık, dalgalı, özel, uğurlu, şanslı, kesik, korkutucu, ürkütücü, mümkün, tuhaf, yoğun, eksik, fazla, küçülmek, ferah, güncel, kel, ilginç, ayrı, benzemek, sessiz, tarihi, en meşhur, farklı, çağdaş, dengesiz, ölçülü, genel, faydalı, ince, kalın, yararlı, kullanışlı, imkânsız, dayanıklı, sıradan, özellik, uyumlu, zevkli
 
 Little Words
 ------------
