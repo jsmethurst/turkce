@@ -1,6 +1,6 @@
 TÜRKÇE — SÖZLÜK
 
-509 verbs · 1353 non-verbs · 40 topics
+509 verbs · 1360 non-verbs · 40 topics
 
 ============================================================
 FİİLLER (VERBS)
@@ -2603,7 +2603,7 @@ otçul                     herbivore
 önlük                     apron
 beyaz önlük               doctor's white coat
 
-A2 DERSTE 176-190
+A2 DERSTE 176-197
 -----------------
 adliye                    courthouse
 anayasa                   constitution (document)
@@ -2620,6 +2620,13 @@ talimat                   instructions
 geyik                     deer
 boynuz                    antlers
 kuyumcu                   jeweler
+karakol                   police station
+küp küp                   diced / cubed
+borcam                    heat-resistant glass dish (brand name + common noun, like Pyrex)
+kısık ateş                low heat (on stove)
+Türk usulü                Turkish-style
+usulü                     method
+taka                      small fishing boat
 
 
 ============================================================
@@ -2648,7 +2655,7 @@ insan, kadın, erkek, çocuk, öğretmen, öğrenci, doktor, pilot, müdür, avu
 
 Places & Buildings
 ------------------
-okul, sınıf, kütüphane, hastane, cami, banka, sinema, kafe, kafeterya, kantin, park, bahçe, şehir, üniversite, havaalanı, havalimanı, durak, market, manav, idari amirlik, halkla ilişkiler, okuma salonu, öğrenci işleri, bina, metropol, müze, okulda, sınıfta, hastanede, sinemada, sinema salonu, cadde, sokak, bu sokak, büfe, şirket, memleket, köy, yer, yerler, sur, devlet, meydan, köprü, tünel, kaldırım, postane, saha, şehir dışı, yurt, apartman, eğlence yeri, çiftlik, semt, valilik, sokak lokantası, neon ışıkları, saray, tarihi yer, Ziraat Bankası, havuz, kule, meclis, nükleer santral, bir yere ait olmak, bir şehirde yaşamak, bir yerde çalışmak, bir yerde oturmak, bir yerde bulunmak, bir yerde kalmak, bir yerde beklemek, bir yerde saklanmak, köşe bucak, buralarda, hayvanat bahçesi, adliye
+okul, sınıf, kütüphane, hastane, cami, banka, sinema, kafe, kafeterya, kantin, park, bahçe, şehir, üniversite, havaalanı, havalimanı, durak, market, manav, idari amirlik, halkla ilişkiler, okuma salonu, öğrenci işleri, bina, metropol, müze, okulda, sınıfta, hastanede, sinemada, sinema salonu, cadde, sokak, bu sokak, büfe, şirket, memleket, köy, yer, yerler, sur, devlet, meydan, köprü, tünel, kaldırım, postane, saha, şehir dışı, yurt, apartman, eğlence yeri, çiftlik, semt, valilik, sokak lokantası, neon ışıkları, saray, tarihi yer, Ziraat Bankası, havuz, kule, meclis, nükleer santral, bir yere ait olmak, bir şehirde yaşamak, bir yerde çalışmak, bir yerde oturmak, bir yerde bulunmak, bir yerde kalmak, bir yerde beklemek, bir yerde saklanmak, köşe bucak, buralarda, hayvanat bahçesi, adliye, karakol
 
 House & Furniture
 -----------------
@@ -2656,11 +2663,11 @@ masa, sandalye, koltuk, dolap, kanepe, yastık, sehpa, halı, duvar, oda, kitapl
 
 Kitchen & Food
 --------------
-mutfak, bardak, fincan, çorba, yemek, lezzetli, çilek, muz, domates, üzüm, zeytinyağı, reçel, ayran, yoğurt, şarap, kahve içmek, meyve suyu, organik, kek, süt, simit, tencere, tava, pişirmek, içmek, hazırlamak, demlemek, tatmak, kesmek, servis yapmak, sipariş vermek, rezervasyon yapmak, bahşiş, tuzlu, kuru yemekler, sulu yemekler, hafif yemek, çok çeşitli, acı, tatlı, ekşi, yağlı yemek, hazır yemek, taze yemek, doğalgaz, peynir, doymak, acıkmak, tabak, kaşık, çatal, bıçak, yumurta, tavuk, balık, salata, elma, armut, limon, karpuz, kavun, kiraz, şeftali, erik, incir, patates, salatalık, soğan, sarımsak, biber, patlıcan, havuç, kabak, ıspanak, fasulye, tuz, şeker, karabiber, baharat, un, bal, karıştırmak, dökmek, ceviz, buzdolabı, tereyağı, kuruyemiş, demet, fiske, kadeh, salkım, vişne, maydanoz, fındık, pul biber, salça, kıyma, asma yaprağı, süzgeç, mantarsız, buzsuz, limonlu, çoban salata, ezogelin çorbası, maden suyu, sütsüz, kafeinsiz, mutfak kültürü, soya sosu, hardal, jambon, nohut, ızgara, buğulama, mangal, ikram sırası, sarmak, yoğurmak, rendelemek, çırpmak, kavurmak, közlemek, matara, kavanoz, lahana, kaynamak, hamur işi, terazi, kurabiye, sap, kalan yemekleri, biberiye, rende, soyacak, çırpma teli, soymak, eritmek, doğramak, dilimlemek, kaynatmak, kızartmak, haşlamak, fırınlamak, ısıtmak, serpmek, süzmek, malzemeler
+mutfak, bardak, fincan, çorba, yemek, lezzetli, çilek, muz, domates, üzüm, zeytinyağı, reçel, ayran, yoğurt, şarap, kahve içmek, meyve suyu, organik, kek, süt, simit, tencere, tava, pişirmek, içmek, hazırlamak, demlemek, tatmak, kesmek, servis yapmak, sipariş vermek, rezervasyon yapmak, bahşiş, tuzlu, kuru yemekler, sulu yemekler, hafif yemek, çok çeşitli, acı, tatlı, ekşi, yağlı yemek, hazır yemek, taze yemek, doğalgaz, peynir, doymak, acıkmak, tabak, kaşık, çatal, bıçak, yumurta, tavuk, balık, salata, elma, armut, limon, karpuz, kavun, kiraz, şeftali, erik, incir, patates, salatalık, soğan, sarımsak, biber, patlıcan, havuç, kabak, ıspanak, fasulye, tuz, şeker, karabiber, baharat, un, bal, karıştırmak, dökmek, ceviz, buzdolabı, tereyağı, kuruyemiş, demet, fiske, kadeh, salkım, vişne, maydanoz, fındık, pul biber, salça, kıyma, asma yaprağı, süzgeç, mantarsız, buzsuz, limonlu, çoban salata, ezogelin çorbası, maden suyu, sütsüz, kafeinsiz, mutfak kültürü, soya sosu, hardal, jambon, nohut, ızgara, buğulama, mangal, ikram sırası, sarmak, yoğurmak, rendelemek, çırpmak, kavurmak, közlemek, matara, kavanoz, lahana, kaynamak, hamur işi, terazi, kurabiye, sap, kalan yemekleri, biberiye, rende, soyacak, çırpma teli, soymak, eritmek, doğramak, dilimlemek, kaynatmak, kızartmak, haşlamak, fırınlamak, ısıtmak, serpmek, süzmek, malzemeler, küp küp, borcam, kısık ateş
 
 Transportation & Travel
 -----------------------
-araba, uçak, dolmuş, vapur, motosiklet, trafik, yolculuk, tur, sahil, havaalanı, havalimanı, bilet almak, seyahat etmek, sürmek, binmek, indirmek, arabada, tatil planı, gezmek, keşfetmek, ziyaret etmek, bavul hazırlamak, harita, geri dönmek, inmek, yat, uzak, gezgin, köy, pist, aktarma, istasyon, otogar, pasaport, vize, benzin, hız, valiz, kamyon, yaya, yaya geçidi, otopark, metro, traktör, fayton, otobüsle
+araba, uçak, dolmuş, vapur, motosiklet, trafik, yolculuk, tur, sahil, havaalanı, havalimanı, bilet almak, seyahat etmek, sürmek, binmek, indirmek, arabada, tatil planı, gezmek, keşfetmek, ziyaret etmek, bavul hazırlamak, harita, geri dönmek, inmek, yat, uzak, gezgin, köy, pist, aktarma, istasyon, otogar, pasaport, vize, benzin, hız, valiz, kamyon, yaya, yaya geçidi, otopark, metro, traktör, fayton, otobüsle, taka
 
 Electronics & Media
 -------------------
@@ -2744,7 +2751,7 @@ bilmek, düşünmek, hatırlamak, unutmak, anlamak, öğrenmek, karar vermek, pl
 
 Describing Things
 -----------------
-eski, küçük, çok, güzel, ucuz, pahalı, sıcak, soğuk, hızlı, zor, geniş, açık, kapalı, dolu, boş, kuru, ıslak, uzak, bozuk, tenha, kalabalık, hareketli, lezzetli, eğlenceli, yorucu, monoton, harika, uygun, meşgul, organik, iyi, kötü, değişik, yeni, yavaş, çabuk, kıymetli, temiz, kirli, mükemmel, berbat, minik, aynı, sert, yumuşak, ağır, hafif, önemli, önemsiz, tehlikeli, gürültü, gürültülü, canlı, özgün, çok çeşitli, büyük, az, yüksek, alçak, kolay, son, dar, yakın, pozitif, eksi, sıkıcı, sıkışık, yamuk, düz, metre kare, sorunlu, problemli, kıvırcık, dalgalı, özel, uğurlu, şanslı, kesik, korkutucu, ürkütücü, mümkün, tuhaf, yoğun, eksik, fazla, küçülmek, ferah, güncel, kel, ilginç, ayrı, benzemek, sessiz, tarihi, en meşhur, farklı, çağdaş, dengesiz, ölçülü, genel, faydalı, ince, kalın, yararlı, kullanışlı, imkânsız, dayanıklı, sıradan, özellik, uyumlu, zevkli, delik
+eski, küçük, çok, güzel, ucuz, pahalı, sıcak, soğuk, hızlı, zor, geniş, açık, kapalı, dolu, boş, kuru, ıslak, uzak, bozuk, tenha, kalabalık, hareketli, lezzetli, eğlenceli, yorucu, monoton, harika, uygun, meşgul, organik, iyi, kötü, değişik, yeni, yavaş, çabuk, kıymetli, temiz, kirli, mükemmel, berbat, minik, aynı, sert, yumuşak, ağır, hafif, önemli, önemsiz, tehlikeli, gürültü, gürültülü, canlı, özgün, çok çeşitli, büyük, az, yüksek, alçak, kolay, son, dar, yakın, pozitif, eksi, sıkıcı, sıkışık, yamuk, düz, metre kare, sorunlu, problemli, kıvırcık, dalgalı, özel, uğurlu, şanslı, kesik, korkutucu, ürkütücü, mümkün, tuhaf, yoğun, eksik, fazla, küçülmek, ferah, güncel, kel, ilginç, ayrı, benzemek, sessiz, tarihi, en meşhur, farklı, çağdaş, dengesiz, ölçülü, genel, faydalı, ince, kalın, yararlı, kullanışlı, imkânsız, dayanıklı, sıradan, özellik, uyumlu, zevkli, delik, Türk usulü, usulü
 
 Little Words
 ------------
