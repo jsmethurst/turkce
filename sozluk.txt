@@ -1,6 +1,6 @@
 TÜRKÇE — SÖZLÜK
 
-509 verbs · 1360 non-verbs · 40 topics
+510 verbs · 1363 non-verbs · 40 topics
 
 ============================================================
 FİİLLER (VERBS)
@@ -1050,7 +1050,7 @@ muayene etmek             to examine (i.e. doctor)
 ameliyat yapmak           to perform surgery
     datif: Doktor hastaya ameliyat yapıyor.  (The doctor is performing surgery on the patient.)
 
-A2 DERSTE 76-96
+A2 DERSTE 76-97
 ---------------
 teşhis koymak             to diagnose
     datif: Doktor hastalığa teşhis koyuyor.  (The doctor is diagnosing the illness.)
@@ -1094,6 +1094,8 @@ miyavlamak                to meow
     örnek: Kuşlar bahçede ötüyor.  (The birds are chirping in the garden.)
 pekiştirmek               to reinforce
     akuzatif: Dersi pekiştiriyorum.  (I'm reinforcing the lesson.)
+atlamak                   to jump
+    ablatif: Çocuklar duvardan atlıyor.  (The children are jumping off the wall.)
 
 
 ============================================================
@@ -2603,7 +2605,7 @@ otçul                     herbivore
 önlük                     apron
 beyaz önlük               doctor's white coat
 
-A2 DERSTE 176-197
+A2 DERSTE 176-200
 -----------------
 adliye                    courthouse
 anayasa                   constitution (document)
@@ -2627,6 +2629,9 @@ kısık ateş                low heat (on stove)
 Türk usulü                Turkish-style
 usulü                     method
 taka                      small fishing boat
+senin hatırın için        for your sake
+fakirlik                  poverty
+açlık                     hunger
 
 
 ============================================================
@@ -2647,11 +2652,11 @@ Time & Schedule
 
 Politeness & Fillers
 --------------------
-buyurun, geçmiş olsun, affedersiniz, rica ederim, teşekkürler, lütfen, afiyet olsun, sağol, bir şey değil, hoş geldiniz, hoş bulduk, güle güle, iyi günler, maalesef, acaba, görüşürüz, ne haber, teşekkür ederim, sıhhatler olsun, her şey yolunda, ellerine sağlık, selam vermek, Bir yastıkta kocayın
+buyurun, geçmiş olsun, affedersiniz, rica ederim, teşekkürler, lütfen, afiyet olsun, sağol, bir şey değil, hoş geldiniz, hoş bulduk, güle güle, iyi günler, maalesef, acaba, görüşürüz, ne haber, teşekkür ederim, sıhhatler olsun, her şey yolunda, ellerine sağlık, selam vermek, Bir yastıkta kocayın, senin hatırın için
 
 People & Professions
 --------------------
-insan, kadın, erkek, çocuk, öğretmen, öğrenci, doktor, pilot, müdür, avukat, garson, oyuncu, futbolcu, şarkıcı, manken, şoför, kurye, ev hanımı, dağcı, dişçi, öğretim elemanı, turist, antikacı, müşteri, bekar, evli, yaşlı, Koreli, ad, soyad, soyadı, evlenmek, doktorlar, çocuklar, öğrenciler, insanlar, meslek, çiçekçi, İngiliz, kimse, emekli, usta, acemi, ağabey, abi, oğul, elektrikçi, hala, anne tarafı, teyze, dayı, anneanne, baba tarafı, amca, babaanne, dede, enişte, yenge, kuzen, kız, erkek kardeş, soy, karı-koca, onlar kardeş, abla, kız kardeş, komşu, akraba, yeğen, herkes, görümce, kayınço, balıkçı, veteriner, yazar, başkan, polis, hemşire, mühendis, asker, aşçı, çiftçi, kasiyer, terzi, mimar, sekreter, esnaf, fırıncı, kasap, ressam, müzisyen, yazılımcı, fotoğrafçı, çift, hırsız, muhasebeci, evsiz, köylü, ikiz, bankacı, aile fotoğrafı, yabancı, yerli turist, misafir, özgeçmiş, medeni durum, iş deneyimi, stajyer, filozof, profesör, mucit, grup, torunlar, takma ad, veli, kuyumcu
+insan, kadın, erkek, çocuk, öğretmen, öğrenci, doktor, pilot, müdür, avukat, garson, oyuncu, futbolcu, şarkıcı, manken, şoför, kurye, ev hanımı, dağcı, dişçi, öğretim elemanı, turist, antikacı, müşteri, bekar, evli, yaşlı, Koreli, ad, soyad, soyadı, evlenmek, doktorlar, çocuklar, öğrenciler, insanlar, meslek, çiçekçi, İngiliz, kimse, emekli, usta, acemi, ağabey, abi, oğul, elektrikçi, hala, anne tarafı, teyze, dayı, anneanne, baba tarafı, amca, babaanne, dede, enişte, yenge, kuzen, kız, erkek kardeş, soy, karı-koca, onlar kardeş, abla, kız kardeş, komşu, akraba, yeğen, herkes, görümce, kayınço, balıkçı, veteriner, yazar, başkan, polis, hemşire, mühendis, asker, aşçı, çiftçi, kasiyer, terzi, mimar, sekreter, esnaf, fırıncı, kasap, ressam, müzisyen, yazılımcı, fotoğrafçı, çift, hırsız, muhasebeci, evsiz, köylü, ikiz, bankacı, aile fotoğrafı, yabancı, yerli turist, misafir, özgeçmiş, medeni durum, iş deneyimi, stajyer, filozof, profesör, mucit, grup, torunlar, takma ad, veli, kuyumcu, fakirlik
 
 Places & Buildings
 ------------------
@@ -2723,7 +2728,7 @@ burada, burası, şurada, şurası, orada, orası, nerede, neresi, ileride, ön,
 
 Feelings
 --------
-sevmek, beğenmek, hoşlanmak, korkmak, üzülmek, sevinmek, kızmak, şaşırmak, sıkılmak, yorulmak, hissetmek, özlemek, merak etmek, güvenmek, eğlenmek, ağlamak, gülmek, gülümsemek, harika, eğlenceli, yorucu, monoton, pozitif enerji, mutlu, üzgün, heyecanlı, memnun, huzurlu, pişman, endişeli, kızgın, yorgun, şaşkın, sinirli, kıskanç, sıkıcı, yormak, sıkıntılı, duygusal, sarılmak, kavuşmak, ummak, rahatlatmak, rahatlamak, üzmek, sinirletmek, değer vermek, saygı duymak, heyecan, anı, hayran olmak, ilgi beklemek, heyecanlanmak, birine kızmak, bir şeye üzülmek, bir habere sevinmek, bir şeye şaşırmak, birini özlemek, birine hayran olmak, birinden şüphelenmek, birinden korkmak, bir şeyden çekinmek, bir şeyden sıkılmak, bir şeyden bıkmak, birinden etkilenmek, birinden hoşlanmak, bir şeyden nefret etmek, bir sesten rahatsız olmak, bir sonuçtan memnun olmak, bir davranıştan utanmak, bir şeyi merak etmek, birinden ilham almak, hatıra
+sevmek, beğenmek, hoşlanmak, korkmak, üzülmek, sevinmek, kızmak, şaşırmak, sıkılmak, yorulmak, hissetmek, özlemek, merak etmek, güvenmek, eğlenmek, ağlamak, gülmek, gülümsemek, harika, eğlenceli, yorucu, monoton, pozitif enerji, mutlu, üzgün, heyecanlı, memnun, huzurlu, pişman, endişeli, kızgın, yorgun, şaşkın, sinirli, kıskanç, sıkıcı, yormak, sıkıntılı, duygusal, sarılmak, kavuşmak, ummak, rahatlatmak, rahatlamak, üzmek, sinirletmek, değer vermek, saygı duymak, heyecan, anı, hayran olmak, ilgi beklemek, heyecanlanmak, birine kızmak, bir şeye üzülmek, bir habere sevinmek, bir şeye şaşırmak, birini özlemek, birine hayran olmak, birinden şüphelenmek, birinden korkmak, bir şeyden çekinmek, bir şeyden sıkılmak, bir şeyden bıkmak, birinden etkilenmek, birinden hoşlanmak, bir şeyden nefret etmek, bir sesten rahatsız olmak, bir sonuçtan memnun olmak, bir davranıştan utanmak, bir şeyi merak etmek, birinden ilham almak, hatıra, açlık
 
 Daily Routine
 -------------
@@ -2739,7 +2744,7 @@ konuşmak, söylemek, demek, sormak, soru sormak, cevaplamak, anlatmak, açıkla
 
 Coming & Going
 --------------
-gitmek, gelmek, dönmek, geri dönmek, çıkmak, dışarı çıkmak, girmek, geçmek, yürümek, koşmak, binmek, inmek, durmak, oturmak, kalkmak, uğramak, tırmanmak, düşmek, taşınmak, ayrılmak, katılmak, gecikmek, yetişmek, uğurlamak, uzanmak, kaçmak, dağılmak, görünmek, kaybolmak, hızlanmak, yavaşlamak, gezdirmek, dolaşmak, pasaja gitmek, varmak, bir yere yaklaşmak, bir yere ulaşmak, bir tehlikeden kurtulmak, birinden uzaklaşmak, bir işten ayrılmak, bir yerden kaçmak, bir şeyden sakınmak, yanaşmak, sallanmak, sallamak, kovalamak
+gitmek, gelmek, dönmek, geri dönmek, çıkmak, dışarı çıkmak, girmek, geçmek, yürümek, koşmak, binmek, inmek, durmak, oturmak, kalkmak, uğramak, tırmanmak, düşmek, taşınmak, ayrılmak, katılmak, gecikmek, yetişmek, uğurlamak, uzanmak, kaçmak, dağılmak, görünmek, kaybolmak, hızlanmak, yavaşlamak, gezdirmek, dolaşmak, pasaja gitmek, varmak, bir yere yaklaşmak, bir yere ulaşmak, bir tehlikeden kurtulmak, birinden uzaklaşmak, bir işten ayrılmak, bir yerden kaçmak, bir şeyden sakınmak, yanaşmak, sallanmak, sallamak, kovalamak, atlamak
 
 Everyday Actions
 ----------------
