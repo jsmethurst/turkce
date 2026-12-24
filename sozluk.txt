@@ -1427,7 +1427,7 @@ havalimanı                international airport
 yolculuk                  journey
 çeyrek geçe               quarter past
 çeyrek kala               quarter to
-buçuk                     half past
+buçuk                     half past / and a half
 teneffüs                  break (school)
 üniversite                university
 Moskova                   Moscow
@@ -1648,7 +1648,7 @@ A1 LISTEDE 482-501
 yanlış                    wrong
 tehlikeli                 dangerous
 koyu                      dark (for colors)
-yaratıcı                  creative
+yaratıcı                  creative (also: creator, used of God)
 diğer                     other
 yalnız                    alone / lonely
 gürültülü                 noisy
