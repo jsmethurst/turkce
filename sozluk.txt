@@ -978,7 +978,7 @@ diyet yapmak              to go on a diet
     örnek: Diyet yapıyorum.  (I'm on a diet.)
 tüketmek                  to consume (a general type of thing)
     akuzatif: Bu cihaz enerjiyi çok tüketiyor.  (This device consumes a lot of energy.)
-kaynamak                  to boil
+kaynamak                  to be boiled
     örnek: Su kaynıyor.  (The water is boiling.)
 dilemek                   to wish
     datif: Sana mutluluk diliyorum.  (I wish you happiness.)
