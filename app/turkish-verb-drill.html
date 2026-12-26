@@ -731,6 +731,10 @@ kbd{font-family:var(--font);background:var(--paper-2);border-radius:5px;padding:
         <button class="btn btn-primary" id="vocabKnowBtn">Doğru →</button>
         <button class="btn btn-primary" id="vocabTestNextBtn" style="margin-left:auto;" hidden>Next →</button>
       </div>
+      <div class="bottom-actions" id="browseActions" style="display:none;">
+        <button class="btn btn-ghost" id="browseBackBtn">← Back</button>
+        <button class="btn btn-primary" id="browseNextBtn">Next →</button>
+      </div>
     </div>
     <p class="hint" style="text-align:center;margin-top:14px;margin-bottom:22px;" id="vocabHintText"><kbd>Space</kbd>: Flip &nbsp; <kbd>Enter</kbd>: Advance &nbsp; <kbd>Left arrow</kbd>: Yanlış &nbsp; <kbd>Right arrow</kbd>: Doğru &nbsp; <kbd>P</kbd>: Play audio</p>
 
@@ -766,6 +770,16 @@ kbd{font-family:var(--font);background:var(--paper-2);border-radius:5px;padding:
         <button class="btn btn-ghost" id="testEndBtn" hidden>End test</button>
       </div>
       <p class="hint" id="testStatus"></p>
+    </div>
+
+    <div class="section-title">Flip through</div>
+    <div class="settings-group" id="browseGroup">
+      <p class="hint">Just flip through the words in your selection, one direction only. Nothing is saved or counted.</p>
+      <div class="test-row">
+        <button class="btn btn-primary" id="browseEn2TrBtn">English → Turkish</button>
+        <button class="btn btn-primary" id="browseTr2EnBtn">Turkish → English</button>
+        <button class="btn btn-ghost" id="browseStopBtn" hidden>Stop flipping</button>
+      </div>
     </div>
 
   </div>
@@ -5141,6 +5155,8 @@ document.querySelectorAll(".tab").forEach(t=>{
 });
 
 const VOCAB_KNOWN_KEY = "fiil_verb_vocab_known_v1";
+// "Flip through" (see browsePool below): plain flashcards, nothing saved.
+const browse = {active:false, dir:"en2tr", items:[], i:0, flipped:false};
 const vocabState = {
   mode: "en2tr",
   masterMode: "both",
@@ -5558,6 +5574,7 @@ function updateVocabTypingUI(){
 
 function updateVocabHintText(){
   const hint = document.getElementById("vocabHintText");
+  if(browse.active){ hint.innerHTML = `Tap the card or <kbd>Space</kbd>: Flip &nbsp; <kbd>Enter</kbd> / <kbd>Right arrow</kbd>: Next &nbsp; <kbd>Left arrow</kbd>: Back &nbsp; <kbd>P</kbd>: Play audio`; return; }
   if(vocabState.typingMode){
     hint.innerHTML = `<kbd>Enter</kbd>: Check/next &nbsp; <kbd>P</kbd>: Play audio`;
   } else {
@@ -5581,6 +5598,7 @@ function showVocabMessage(title, detail){
 }
 
 function nextVocabCard(){
+  if(browse.active){ renderBrowse(); return; }
   vocabState.allDone = false;
   document.getElementById("vocabAnswerInput").value = "";
   if(vocabState.test){
@@ -5719,6 +5737,7 @@ function showVocabItem(item){
 }
 
 function refreshVocabCard(){
+  if(browse.active){ renderBrowse(); return; }
   if(!vocabState.current){ nextVocabCard(); return; }
   if(!vocabState.test){
     const pool = vocabPool();
@@ -5741,6 +5760,7 @@ function refreshVocabCard(){
 }
 
 function flipVocabCard(){
+  if(browse.active){ browse.flipped = !browse.flipped; renderBrowse(); return; }
   if(!vocabState.current || vocabState.typingMode) return;
   vocabState.flipped = !vocabState.flipped;
   setVocabBackVisible(vocabState.flipped);
@@ -5948,6 +5968,7 @@ function updateTestUI(){
   }
 }
 function startTest(keys){
+  stopBrowse();
   const lists = testLists().filter(l=>keys.includes(l.key) && l.items.length);
   if(!lists.length) return;
   closeTestModal();
@@ -6052,8 +6073,9 @@ function vocabRestartIfDone(e){
   return true;
 }
 document.getElementById("vocabSpeakBtn").onclick = ()=>{
-  if(!vocabState.current) return;
-  speak(vocabState.current.tr, "tr-TR");
+  const cur = browse.active ? browse.items[browse.i] : vocabState.current;
+  if(!cur) return;
+  speak(cur.tr, "tr-TR");
 };
 document.getElementById("vocabCheckBtn").onclick = checkVocabAnswer;
 document.getElementById("vocabAnswerInput").addEventListener("keydown", e=>{
@@ -6169,6 +6191,86 @@ document.addEventListener("keydown", e=>{
     if(turkishVisible) document.getElementById("vocabSpeakBtn").click();
   }
 });
+
+// ---- Flip through: plain flashcards in one direction. Nothing is saved, counted or sent. ----
+function browsePool(){
+  const items = [];
+  const weakOnly = vocabState.masterMode==="weak";
+  const keep = item=>{
+    if(state.hidden.has(vocabKnownKey(item))) return false;
+    return !(weakOnly && !inWeakSelection(vocabKnownKey(item)));
+  };
+  VERBS.forEach((v,i)=>{ if(!pageEnabled(v)) return; const it = {kind:"verb", idx:i, tr:v.inf, en:v.vocabGloss, key:v.key}; if(keep(it)) items.push(it); });
+  NONVERBS.forEach((nv,i)=>{ if(!nonverbEnabled(nv)) return; const it = {kind:"nonverb", idx:i, tr:nv.tr, en:nv.en, key:nv.key}; if(keep(it)) items.push(it); });
+  for(let i=items.length-1;i>0;i--){ const j = Math.floor(Math.random()*(i+1)); [items[i], items[j]] = [items[j], items[i]]; }
+  return items;
+}
+function renderBrowse(){
+  const item = browse.items[browse.i];
+  if(!item){ stopBrowse(); return; }
+  disarmTags();
+  const detail = vocabItemDetail(item);
+  const front = document.getElementById("vocabFront"), back = document.getElementById("vocabBack");
+  back.classList.remove("vocab-note");
+  front.style.cursor = back.style.cursor = "pointer";
+  if(browse.dir==="tr2en"){ front.textContent = detail.inf; back.innerHTML = detail.gloss + detail.caseNotes; }
+  else { front.textContent = detail.gloss; back.innerHTML = detail.inf + detail.caseNotes; }
+  setVocabBackVisible(browse.flipped);
+  document.getElementById("vocabTierTag").textContent = detail.tag;
+  document.getElementById("vocabScoreTag").hidden = true;
+  const tag = document.getElementById("vocabTestTag");
+  tag.hidden = false; tag.textContent = `Flip ${browse.i+1} / ${browse.items.length}`;
+  document.getElementById("vocabAnswerRow").style.display = "none";
+  const fb = document.getElementById("vocabFeedback"); fb.className = "feedback"; fb.innerHTML = "";
+  document.querySelector("#tab-vocab .bottom-actions").style.display = "none";
+  document.getElementById("browseActions").style.display = "flex";
+  document.getElementById("browseBackBtn").disabled = browse.i===0;
+  document.getElementById("vocabSpeakBtn").style.visibility = (browse.dir==="tr2en" || browse.flipped) ? "visible" : "hidden";
+  updateVocabHintText();
+}
+function startBrowse(dir){
+  if(vocabState.test) return;
+  const items = browsePool();
+  if(!items.length){ showVocabMessage("Nothing matches this filter."); return; }
+  Object.assign(browse, {active:true, dir, items, i:0, flipped:false});
+  document.getElementById("browseStopBtn").hidden = false;
+  document.getElementById("testStartBtn").disabled = true;
+  renderBrowse();
+  document.querySelector("#tab-vocab .card").scrollIntoView({block:"start", behavior:"smooth"});   // the card is above the buttons on a phone
+}
+function stopBrowse(){
+  if(!browse.active) return;
+  browse.active = false;
+  document.getElementById("browseStopBtn").hidden = true;
+  document.getElementById("browseActions").style.display = "none";
+  document.querySelector("#tab-vocab .bottom-actions").style.display = "";
+  document.getElementById("testStartBtn").disabled = !!vocabState.testDone;
+  updateTestUI();
+  nextVocabCard();
+}
+function browseStep(d){
+  if(!browse.active) return;
+  let i = browse.i + d;
+  if(i<0) return;
+  if(i>=browse.items.length){ browse.items = browsePool(); i = 0; }   // end of the pile: shuffle and go round again
+  browse.i = i; browse.flipped = false;
+  renderBrowse();
+}
+document.getElementById("browseEn2TrBtn").onclick = ()=>startBrowse("en2tr");
+document.getElementById("browseTr2EnBtn").onclick = ()=>startBrowse("tr2en");
+document.getElementById("browseStopBtn").onclick = stopBrowse;
+document.getElementById("browseNextBtn").onclick = ()=>browseStep(1);
+document.getElementById("browseBackBtn").onclick = ()=>browseStep(-1);
+document.addEventListener("keydown", e=>{
+  if(!browse.active || document.getElementById("tab-vocab").style.display==="none") return;
+  if(e.metaKey || e.ctrlKey || e.altKey) return;
+  const tag = document.activeElement && document.activeElement.tagName;
+  if(tag==="INPUT" || tag==="TEXTAREA" || tag==="SELECT" || (document.activeElement && document.activeElement.id==="browseStopBtn")) return;
+  if(e.key===" " || e.code==="Space"){ e.preventDefault(); e.stopPropagation(); flipVocabCard(); }
+  else if(e.key==="Enter" || e.key==="ArrowRight"){ e.preventDefault(); e.stopPropagation(); browseStep(1); }
+  else if(e.key==="ArrowLeft"){ e.preventDefault(); e.stopPropagation(); browseStep(-1); }
+  else if(e.key==="p" || e.key==="P"){ e.preventDefault(); e.stopPropagation(); if(browse.dir==="tr2en" || browse.flipped) document.getElementById("vocabSpeakBtn").click(); }
+}, true);
 
 // ---- Tekrar (experimental): spaced repetition over every word answered at least once ----
 // No extra data is saved: when a word is due comes from its last answer's time (wordStats.at) and
