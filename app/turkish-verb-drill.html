@@ -775,7 +775,7 @@ kbd{font-family:var(--font);background:var(--paper-2);border-radius:5px;padding:
 
     <div class="section-title">Flip through</div>
     <div class="settings-group" id="browseGroup">
-      <p class="hint">Just flip through the words in your selection, one direction only. Doğru and Yanlış only sort the cards for this run: nothing is saved, counted or sent.</p>
+      <p class="hint">Just flip through the words in your selection, one direction only. Doğru and Yanlış count towards your progress like normal flashcards; Next just moves on.</p>
       <div class="test-row">
         <button class="btn btn-primary" id="browseEn2TrBtn">English → Turkish</button>
         <button class="btn btn-primary" id="browseTr2EnBtn">Turkish → English</button>
@@ -5177,7 +5177,7 @@ document.querySelectorAll(".tab").forEach(t=>{
 });
 
 const VOCAB_KNOWN_KEY = "fiil_verb_vocab_known_v1";
-// "Flip through" (see browsePool below): plain flashcards, nothing saved.
+// "Flip through" (see browsePool below): flashcards in one direction; Doğru / Yanlış count like normal flashcards.
 const browse = {active:false, dir:"en2tr", queue:[], cur:null, right:new Set(), wrong:0, flipped:false, finished:false};
 const vocabState = {
   mode: "en2tr",
@@ -5596,7 +5596,7 @@ function updateVocabTypingUI(){
 
 function updateVocabHintText(){
   const hint = document.getElementById("vocabHintText");
-  if(browse.active){ hint.innerHTML = `Tap the card or <kbd>Space</kbd>: Flip &nbsp; <kbd>Enter</kbd>: Next &nbsp; <kbd>Left arrow</kbd>: Yanlış &nbsp; <kbd>Right arrow</kbd>: Doğru &nbsp; <kbd>P</kbd>: Play audio (nothing here is saved)`; return; }
+  if(browse.active){ hint.innerHTML = `Tap the card or <kbd>Space</kbd>: Flip &nbsp; <kbd>Enter</kbd>: Next &nbsp; <kbd>Left arrow</kbd>: Yanlış &nbsp; <kbd>Right arrow</kbd>: Doğru &nbsp; <kbd>P</kbd>: Play audio`; return; }
   if(vocabState.typingMode){
     hint.innerHTML = `<kbd>Enter</kbd>: Check/next &nbsp; <kbd>P</kbd>: Play audio`;
   } else {
@@ -6233,7 +6233,8 @@ function browseNextItem(){
     // End of the pile: go round again with every card not yet marked doğru in this run.
     browse.queue = browsePool().filter(it=>!browse.right.has(it.key));
   }
-  browse.cur = browse.queue.shift() || null;
+  const nx = browse.queue.shift();
+  browse.cur = nx ? {...nx} : null;   // a fresh object each time, so a repeated card counts again
   browse.finished = !browse.cur;
 }
 function renderBrowse(){
@@ -6293,10 +6294,13 @@ function stopBrowse(){
   updateTestUI();
   nextVocabCard();
 }
-// Session-only sorting: doğru takes the card out of this run, yanlış brings it back after a few other cards. Nothing is stored.
+// Doğru / Yanlış count exactly like the normal flashcards (answer history, Tekrar, Sözlük colours, progress filter).
+// Within this run doğru also takes the card out of the pile, and yanlış brings it back after a few other cards.
 function browseMark(kind){
   if(!browse.active || !browse.cur || browse.finished) return;
   const it = browse.cur;
+  recordWordResult(it, kind==="right");
+  if(updatesProgressFilter()) setKnown(vocabKnownKey(it), kind==="right");
   if(kind==="right"){ browse.right.add(it.key); }
   else { browse.wrong++; browse.queue.splice(Math.min(browse.queue.length, 3 + Math.floor(Math.random()*4)), 0, it); }
   browseNextItem(); renderBrowse();
