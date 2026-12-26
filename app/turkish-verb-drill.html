@@ -3706,20 +3706,40 @@ function daysAgoText(iso){
 }
 // A test result ages from plain (under 5 days) through yellow (day 5) to red (day 10 and later); under 90% is red at any age.
 const TEST_YELLOW_DAY = 5, TEST_RED_DAY = 10;
+// Per-learner setting `a1RedDays` (set in the database for one account): A1 lists only turn red after that many days
+// (the yellow-to-red shading stretches to it), and a score under 90% doesn't turn them red. Everyone else keeps the normal rule.
+let A1_RED_DAYS = 0;
+try{ A1_RED_DAYS = Number(localStorage.getItem("turkce_a1_red_days")) || 0; }catch(e){}
+function applyLevelSettings(S){
+  const n = Number(S && S.a1RedDays) || 0;
+  if(n===A1_RED_DAYS) return;
+  A1_RED_DAYS = n;
+  try{ localStorage.setItem("turkce_a1_red_days", String(n)); }catch(e){}
+  if(typeof refreshTestDisplays==="function" && testResults) refreshTestDisplays();
+}
+function isA1TestKey(key){
+  if(!A1_RED_DAYS) return false;
+  const all = [...VERB_PAGES, ...VERB_BONUS_CHUNKS, ...NONVERB_CHUNKS];
+  const k = String(key).startsWith("page") ? Number(String(key).slice(4)) : key;
+  const l = all.find(x=>x.key===k);
+  return !!l && /^A1 /.test(l.label);
+}
 function testIsDue(key){
   const r = testResults && testResults[key];
   if(!r || !r.last) return false;
+  if(isA1TestKey(key)) return daysSince(r.last.date) >= A1_RED_DAYS;
   return daysSince(r.last.date) >= TEST_RED_DAY || r.last.pct < 90;
 }
 // The colour for a test result line, or "" for a fresh good one.
 function testAgeColor(key){
   const r = testResults && testResults[key];
   if(!r || !r.last) return "";
-  if(r.last.pct < 90) return "var(--tile-red)";
+  const a1 = isA1TestKey(key), redDay = a1 ? A1_RED_DAYS : TEST_RED_DAY;
+  if(!a1 && r.last.pct < 90) return "var(--tile-red)";
   const days = daysSince(r.last.date);
   if(days < TEST_YELLOW_DAY) return "";
-  if(days >= TEST_RED_DAY) return "var(--tile-red)";
-  const red = Math.round((days - TEST_YELLOW_DAY) / (TEST_RED_DAY - TEST_YELLOW_DAY) * 100);   // 0% red at day 5 → 100% at day 10
+  if(days >= redDay) return "var(--tile-red)";
+  const red = Math.round((days - TEST_YELLOW_DAY) / (redDay - TEST_YELLOW_DAY) * 100);   // 0% red at day 5 → 100% at the red day
   return `color-mix(in srgb, var(--tile-red) ${red}%, var(--tile-gold))`;
 }
 function testSummaryText(key){
@@ -3777,6 +3797,7 @@ function onRemoteSettings(snap){
   if(!Object.keys(S).some(k=>JSON.stringify(cur[k]) !== JSON.stringify(S[k]))) return;
   applyFormsSettings(S);
   applyVocabSettings(S);
+  applyLevelSettings(S);
   lastLocalSettings = collectSettings();
   try{ localStorage.setItem(SETTINGS_KEY, JSON.stringify(lastLocalSettings)); }catch(e){}
   syncSettingsUI();
