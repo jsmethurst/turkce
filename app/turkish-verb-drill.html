@@ -1586,7 +1586,7 @@ const personalSignedIn = ()=>!!(window.turkceBackend && window.turkceBackend.lis
 
 function buildVerbBonusChunks(){
   const chunks = [];
-  [["bonus","bonusg","A1 Derste"],["a2listbonus","a2listvg","A2 Listede"],["a2bonus","a2bonusg","A2 Derste"]].forEach(([page, prefix, name])=>{
+  [["bonus","bonusg","A1 Derste"],["a2listbonus","a2listvg","A2 Listede"],["a2bonus","a2bonusg","A2 Derste"],["b1bonus","b1bonusg","B1 Derste"]].forEach(([page, prefix, name])=>{
     const items = VERBS.filter(v=>v.page===page);
     for(let i=0;i<items.length;i+=25){
       const key = `${prefix}${Math.floor(i/25)+1}`;
@@ -1604,7 +1604,7 @@ const NONVERBS = [];
 // Every list is named "<level> Listede" or "<level> Derste". The A1 Listede lists are the two Ünite sheets and then
 // Sıfatlar, numbered on from one list to the next (the same way as the verb pages). The chunk keys never change.
 // [unit, chunk key prefix, label, continues the A1 Listede numbering]
-const NONVERB_EXTRA_UNITS = [["other","otherg","A1 Derste"],["sifatlar","sifatg","A1 Listede",true],["a2l","a2listg","A2 Listede"],["a2","a2otherg","A2 Derste"]];
+const NONVERB_EXTRA_UNITS = [["other","otherg","A1 Derste"],["sifatlar","sifatg","A1 Listede",true],["a2l","a2listg","A2 Listede"],["a2","a2otherg","A2 Derste"],["b1","b1otherg","B1 Derste"]];
 function buildNonverbChunks(){
   const chunks = [];
   let listedeSoFar = 0;   // words already numbered in A1 Listede
@@ -1648,7 +1648,7 @@ const CASE_INFO = {};
 function setDictionary(verbRows, nonverbRows, topicRows){
   const verbs = verbRows.map(r=>{
     const v = makeVerb(r.inf, r.base, r.ing, r.past, r.pp, r.gloss, r.num ?? null);
-    v.page = r.page==="other" ? "bonus" : r.page==="a2" ? "a2bonus" : r.page==="a2l" ? "a2listbonus" : r.page;
+    v.page = r.page==="other" ? "bonus" : r.page==="a2" ? "a2bonus" : r.page==="b1" ? "b1bonus" : r.page==="a2l" ? "a2listbonus" : r.page;
     v.key = r.k || `verb:${r.inf}`;   // permanent progress key: it never changes, even if the Turkish is respelled
     return v;
   });
@@ -3593,7 +3593,7 @@ function caseTagsHTML(v){
 function isSimpleVerb(v){ return v.inf.indexOf(" ")===-1; }
 function pageEnabled(v){
   if(v.page==null) return true;
-  if(v.page==="bonus" || v.page==="a2bonus" || v.page==="a2listbonus" || v.page==="mine" || v.page==="bible"){
+  if(v.page==="bonus" || v.page==="a2bonus" || v.page==="b1bonus" || v.page==="a2listbonus" || v.page==="mine" || v.page==="bible"){
     if(state.bonusVerbChunks.has(v.bonusChunkKey)) return true;
   } else if(state.pages.has(v.page)){
     return true;
@@ -3749,7 +3749,7 @@ function testSummaryText(key){
 }
 // On the Sözlük selection page the A1 / A2 box already says which level a list is in, so its chips just read "Listede 1-25" or "Derste 1-25".
 // Everywhere else (Progress, Vocab tests, summaries, search tags) the full name, "A1 Listede 1-25", is kept.
-const boxLabel = label=>String(label).replace(/^A[12] (?=(Listede|Derste))/, "");
+const boxLabel = label=>String(label).replace(/^[AB][12] (?=(Listede|Derste))/, "");
 function setChipLabel(el, label, testKey){
   el.textContent = boxLabel(label);
   if(!testResults) return;
@@ -3987,6 +3987,9 @@ function renderPageChips(){
   const a2 = chipGroup(pageChips, "A2 - not editable", "a1 a2");
   VERB_BONUS_CHUNKS.filter(bc=>bc.key.startsWith("a2listvg")).forEach(bc=>addVerbChunk(a2, bc));
   VERB_BONUS_CHUNKS.filter(bc=>bc.key.startsWith("a2bonusg")).forEach(bc=>addVerbChunk(a2, bc));
+  // B1 (from January 2027): its own box, shown once it has words.
+  const b1Verbs = VERB_BONUS_CHUNKS.filter(bc=>bc.key.startsWith("b1bonusg"));
+  if(b1Verbs.length){ const b1 = chipGroup(pageChips, "B1 - not editable", "a1 a2"); b1Verbs.forEach(bc=>addVerbChunk(b1, bc)); }
 }
 renderPageChips();
 function allVerbsSelected(){ return VERB_PAGES.every(p=>state.pages.has(p.key)) && VERB_BONUS_CHUNKS.every(c=>state.bonusVerbChunks.has(c.key)); }
@@ -4135,6 +4138,8 @@ function renderNonverbChunkChips(){
   const a2 = chipGroup(nonverbChunkChips, "A2 - not editable", "a1 a2");
   NONVERB_CHUNKS.filter(c=>c.unit==="a2l").forEach(c=>addChunk(a2, c));
   NONVERB_CHUNKS.filter(c=>c.unit==="a2").forEach(c=>addChunk(a2, c));
+  const b1Non = NONVERB_CHUNKS.filter(c=>c.unit==="b1");
+  if(b1Non.length){ const b1 = chipGroup(nonverbChunkChips, "B1 - not editable", "a1 a2"); b1Non.forEach(c=>addChunk(b1, c)); }
 }
 renderNonverbChunkChips();
 // Sözlük has two views: the list selection (default) and the progress colors.
@@ -5025,7 +5030,7 @@ function renderNonverbReferencePanel(){
   // Personal lists first, then Listede, then Derste (as on the List selection view).
   const byName = (a,b)=>a.label.localeCompare(b.label, "tr", {numeric:true});
   const a1 = NONVERB_CHUNKS.filter(c=>!c.personal);
-  [...NONVERB_CHUNKS.filter(c=>c.personal).sort(byName), ...a1.filter(c=>c.unit===1 || c.unit===2 || c.unit==="sifatlar"), ...a1.filter(c=>c.unit==="other"), ...a1.filter(c=>c.unit==="a2l"), ...a1.filter(c=>c.unit==="a2")].forEach(c=>{
+  [...NONVERB_CHUNKS.filter(c=>c.personal).sort(byName), ...a1.filter(c=>c.unit===1 || c.unit===2 || c.unit==="sifatlar"), ...a1.filter(c=>c.unit==="other"), ...a1.filter(c=>c.unit==="a2l"), ...a1.filter(c=>c.unit==="a2"), ...a1.filter(c=>c.unit==="b1")].forEach(c=>{
     if(!c.items.length) return;
     const title = document.createElement("div");
     title.className = "ref-page-title";

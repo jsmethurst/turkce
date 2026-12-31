@@ -63,7 +63,7 @@ def main():
         if items:
             groups.append((f"A1 LISTEDE {n + 1}-{n + len(items)}", items))
             n += len(items)
-    for page, name in (("other", "A1 DERSTE"), ("a2l", "A2 LISTEDE"), ("a2", "A2 DERSTE")):
+    for page, name in (("other", "A1 DERSTE"), ("a2l", "A2 LISTEDE"), ("a2", "A2 DERSTE"), ("b1", "B1 DERSTE")):
         items = [v for v in verbs if v["page"] == page]
         for a, b, chunk in chunks(items):
             groups.append((f"{name} {a}-{b}", chunk))
@@ -76,7 +76,7 @@ def main():
     # A1 Listede = Ünite 1, Ünite 2, Sıfatlar, numbered on from one list to the next (as in the app).
     listede = 0
     for unit, name, runs_on in ((1, "A1 Listede", True), (2, "A1 Listede", True), ("sifatlar", "A1 Listede", True),
-                                ("other", "A1 Derste", False), ("a2l", "A2 Listede", False), ("a2", "A2 Derste", False)):
+                                ("other", "A1 Derste", False), ("a2l", "A2 Listede", False), ("a2", "A2 Derste", False), ("b1", "B1 Derste", False)):
         items = [x for x in nonverbs if x["unit"] == unit]
         offset = listede if runs_on else 0
         for a, b, chunk in chunks(items):

@@ -20,7 +20,7 @@ def low(s):
 def main(words):
     d = load_dictionary()
     index = {}
-    unit = {1: "1. Ünite", 2: "2. Ünite", "other": "Derste", "sifatlar": "Sıfatlar"}
+    unit = {1: "1. Ünite", 2: "2. Ünite", "other": "Derste", "sifatlar": "Sıfatlar", "a2l": "A2 Listede", "a2": "A2 Derste", "b1": "B1 Derste"}
     for v in d["verbs"]:
         where = f"verb, {v['page']}. Sayfa" if isinstance(v["page"], int) else "verb, Derste"
         index.setdefault(low(v["inf"]), []).append(f"{where} ({v['gloss']})")
